@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Modelo de bloco de tarefa para copiar e colar ao adicionar novos trabalhos nas páginas de matéria do portfólio.">
+<title>Modelo de Tarefa — Guia rápido</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  /* Estilos exclusivos desta página-guia (não faz parte do visual do site) */
+  .guia-corpo { max-width: 76ch; }
+  .guia-corpo h2 { margin-top: 40px; margin-bottom: 14px; font-size: 1.4rem; }
+  .guia-corpo p, .guia-corpo li { color: var(--muted); font-size: 0.96rem; line-height: 1.7; }
+  .guia-corpo ol, .guia-corpo ul { padding-left: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .guia-corpo code {
+    font-family: var(--fonte-mono);
+    background: var(--panel);
+    border: 1px solid var(--edge);
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-size: 0.85em;
+    color: var(--text);
+  }
+  .guia-aviso {
+    margin-top: 18px;
+    padding: 16px 20px;
+    border-left: 3px solid var(--accent);
+    background: var(--panel);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .guia-bloco-codigo {
+    margin-top: 18px;
+    background: var(--graphite);
+    border: 1px solid var(--edge);
+    border-radius: var(--raio);
+    padding: 22px;
+    overflow-x: auto;
+  }
+  .guia-bloco-codigo pre { margin: 0; }
+  .guia-bloco-codigo code {
+    display: block;
+    background: none;
+    border: none;
+    padding: 0;
+    white-space: pre;
+    font-size: 0.8rem;
+    line-height: 1.6;
+  }
+  .guia-preview {
+    margin-top: 18px;
+    padding: 24px;
+    border: 1px dashed var(--edge);
+    border-radius: var(--raio);
+  }
+</style>
+</head>
+<body data-page="modelo" data-subject="matematica">
+
+<canvas id="estrelas" aria-hidden="true"></canvas>
+<div class="barra-progresso" aria-hidden="true"></div>
+
+<header class="navbar">
+  <div class="navbar__inner">
+    <a href="index.html" class="marca">
+      <span class="marca__quadro" aria-hidden="true">VM</span>
+      <span class="marca__textos">
+        <span class="marca__nome">Victor Morsoletto</span>
+        <span class="marca__sub">Portfólio do estudante</span>
+      </span>
+    </a>
+
+    <button class="nav__burguer" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+      <span class="nav__burguer-barra"></span>
+      <span class="nav__burguer-barra"></span>
+      <span class="nav__burguer-barra"></span>
+    </button>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <ul class="nav__lista" id="menu-principal">
+        <li class="nav__item">
+          <a href="index.html" class="nav__link" data-nav="inicio">Início</a>
+        </li>
+        <li class="nav__item nav__item--dropdown">
+          <a href="index.html#materias" class="nav__link" data-nav="materias">Matérias</a>
+          <div class="nav__submenu vidro">
+            <ul class="nav__submenu-lista">
+              <li><a href="materias/linguagem.html" class="nav__submenu-item nav__submenu-item--linguagem"><span class="nav__submenu-dot" aria-hidden="true"></span>Linguagens</a></li>
+              <li><a href="materias/humanas.html" class="nav__submenu-item nav__submenu-item--humanas"><span class="nav__submenu-dot" aria-hidden="true"></span>Humanas</a></li>
+              <li><a href="materias/natureza.html" class="nav__submenu-item nav__submenu-item--natureza"><span class="nav__submenu-dot" aria-hidden="true"></span>Natureza</a></li>
+              <li><a href="materias/matematica.html" class="nav__submenu-item nav__submenu-item--matematica"><span class="nav__submenu-dot" aria-hidden="true"></span>Matemática</a></li>
+              <li><a href="materias/tecnico.html" class="nav__submenu-item nav__submenu-item--tecnico"><span class="nav__submenu-dot" aria-hidden="true"></span>Técnico</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav__item"><a href="curriculo.html" class="nav__link" data-nav="curriculo">Currículo</a></li>
+        <li class="nav__item"><a href="contato.html" class="nav__link" data-nav="contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <header class="materia-cabecalho container">
+    <span class="sobrancelha reveal">
+      <span class="sobrancelha__ponto" aria-hidden="true"></span>
+      MODELO · NÃO FAZ PARTE DO MENU DO SITE
+    </span>
+    <h1 class="materia-cabecalho__titulo" data-split>Modelo de tarefa</h1>
+    <span class="materia-cabecalho__fio" aria-hidden="true"></span>
+    <p class="materia-cabecalho__linha reveal">
+      Este arquivo é só uma ferramenta de apoio: guarda o bloco de código de uma tarefa pronto
+      para copiar e colar sempre que você adicionar um novo trabalho em qualquer matéria. Ele não
+      aparece no menu do site nem precisa ser publicado — pode ficar só no seu computador.
+    </p>
+  </header>
+
+  <section class="secao guia-corpo container">
+
+    <h2 data-split>Como adicionar uma nova tarefa</h2>
+    <ol>
+      <li>Abra o arquivo HTML da matéria dentro da pasta <code>materias/</code> (por exemplo, <code>materias/matematica.html</code>) e encontre o trimestre certo.</li>
+      <li>Copie todo o bloco de código lá embaixo, entre os comentários <code>&lt;!-- ===== EDITE AQUI ===== --&gt;</code> e <code>&lt;!-- ===== FIM EDITE AQUI ===== --&gt;</code>.</li>
+      <li>Cole o bloco copiado dentro da <code>&lt;div class="tarefas-lista"&gt;</code> do trimestre, logo depois da última tarefa existente.</li>
+      <li>Troque o código da tarefa (T01, T02, T03...), o título, a data e as etiquetas (individual/em dupla/em grupo, nota, professor).</li>
+      <li>Reescreva os três parágrafos: o que o professor pediu, como você fez e o que aprendeu.</li>
+      <li>Ajuste a lista de anexos — veja como abaixo.</li>
+    </ol>
+
+    <h2 data-split>Como adicionar um anexo</h2>
+    <p>Existem dois tipos de anexo, e cada um usa um formato de link diferente:</p>
+    <ul>
+      <li><strong>Arquivo local</strong> (PDF, DOCX, PPTX, XLSX, IMG, ZIP, CÓD): salve o arquivo dentro de <code>assets/arquivos/[matéria]/</code> e aponte o <code>href</code> para ele, mantendo o atributo <code>download</code>.</li>
+      <li><strong>Link externo</strong> (GitHub, Google Drive, Figma, YouTube...): use a URL completa no <code>href</code>, com <code>target="_blank" rel="noopener"</code> e <strong>sem</strong> o atributo <code>download</code>.</li>
+    </ul>
+
+    <div class="guia-aviso">
+      Como este é um site estático, sem servidor, não existe botão de upload. O fluxo é sempre:
+      colocar o arquivo dentro da pasta certa em <code>assets/arquivos/</code> e depois criar o
+      link no HTML apontando para ele.
+    </div>
+
+    <h2 data-split>Tipos de anexo disponíveis</h2>
+    <p>Use um destes textos dentro do <code>&lt;span class="anexo__tipo"&gt;</code>, de acordo com o tipo de arquivo:</p>
+    <div class="tags">
+      <span class="tag">PDF</span>
+      <span class="tag">DOCX</span>
+      <span class="tag">PPTX</span>
+      <span class="tag">XLSX</span>
+      <span class="tag">IMG</span>
+      <span class="tag">ZIP</span>
+      <span class="tag">CÓD</span>
+      <span class="tag">LINK</span>
+    </div>
+
+    <h2 data-split>Bloco para copiar</h2>
+    <p>Este é o bloco de uma tarefa vazia, pronto para você preencher (o caminho do anexo local usa <code>../</code> porque foi escrito pensando em um arquivo dentro de <code>materias/</code>):</p>
+
+    <div class="guia-bloco-codigo">
+<pre><code>&lt;!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== --&gt;
+&lt;article class="tarefa vidro"&gt;
+  &lt;button class="tarefa__cabecalho" type="button" aria-expanded="false"&gt;
+    &lt;span class="tarefa__codigo"&gt;T04&lt;/span&gt;
+    &lt;span class="tarefa__titulo"&gt;Título da tarefa&lt;/span&gt;
+    &lt;span class="tarefa__data mono"&gt;DD/MM/AAAA&lt;/span&gt;
+    &lt;span class="tarefa__seta" aria-hidden="true"&gt;&lt;/span&gt;
+  &lt;/button&gt;
+  &lt;div class="tarefa__corpo-wrapper"&gt;
+    &lt;div class="tarefa__corpo-interno"&gt;
+      &lt;div class="tarefa__corpo"&gt;
+        &lt;div class="tags"&gt;
+          &lt;span class="tag"&gt;Individual&lt;/span&gt;
+          &lt;span class="tag"&gt;Nota: 0,0&lt;/span&gt;
+          &lt;span class="tag"&gt;Nome do professor&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;div class="tarefa__descricao"&gt;
+          &lt;p&gt;&lt;strong&gt;O que o professor pediu:&lt;/strong&gt; descreva o que foi solicitado.&lt;/p&gt;
+          &lt;p&gt;&lt;strong&gt;Como eu fiz:&lt;/strong&gt; descreva como você resolveu a tarefa.&lt;/p&gt;
+          &lt;p&gt;&lt;strong&gt;O que aprendi:&lt;/strong&gt; descreva o que você aprendeu com ela.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class="anexos"&gt;
+          &lt;span class="anexos__rotulo mono"&gt;Anexos&lt;/span&gt;
+          &lt;div class="anexos__lista"&gt;
+            &lt;!-- anexo local: salve o arquivo em assets/arquivos/[materia]/ --&gt;
+            &lt;a href="../assets/arquivos/[materia]/nome-do-arquivo.pdf" download class="anexo"&gt;
+              &lt;span class="anexo__tipo"&gt;PDF&lt;/span&gt;
+              &lt;span class="anexo__nome"&gt;nome-do-arquivo.pdf&lt;/span&gt;
+              &lt;span class="anexo__seta" aria-hidden="true"&gt;↓&lt;/span&gt;
+            &lt;/a&gt;
+            &lt;!-- anexo externo: use a URL completa, sem o atributo download --&gt;
+            &lt;a href="https://github.com/seu-usuario/nome-do-repositorio" target="_blank" rel="noopener" class="anexo"&gt;
+              &lt;span class="anexo__tipo"&gt;LINK&lt;/span&gt;
+              &lt;span class="anexo__nome"&gt;Repositório no GitHub&lt;/span&gt;
+              &lt;span class="anexo__seta" aria-hidden="true"&gt;↗&lt;/span&gt;
+            &lt;/a&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/article&gt;
+&lt;!-- ===== FIM EDITE AQUI ===== --&gt;</code></pre>
+    </div>
+
+    <h2 data-split>Pré-visualização</h2>
+    <p>Assim fica o bloco renderizado (clique no cabeçalho para abrir e fechar). Aqui embaixo os
+    caminhos dos anexos foram ajustados para funcionar a partir da raiz do site, já que esta
+    página de guia está fora da pasta <code>materias/</code>.</p>
+
+    <div class="guia-preview">
+      <div class="tarefas-lista">
+        <article class="tarefa vidro">
+          <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+            <span class="tarefa__codigo">T04</span>
+            <span class="tarefa__titulo">Título da tarefa</span>
+            <span class="tarefa__data mono">DD/MM/AAAA</span>
+            <span class="tarefa__seta" aria-hidden="true"></span>
+          </button>
+          <div class="tarefa__corpo-wrapper">
+            <div class="tarefa__corpo-interno">
+              <div class="tarefa__corpo">
+                <div class="tags">
+                  <span class="tag">Individual</span>
+                  <span class="tag">Nota: 0,0</span>
+                  <span class="tag">Nome do professor</span>
+                </div>
+                <div class="tarefa__descricao">
+                  <p><strong>O que o professor pediu:</strong> descreva o que foi solicitado.</p>
+                  <p><strong>Como eu fiz:</strong> descreva como você resolveu a tarefa.</p>
+                  <p><strong>O que aprendi:</strong> descreva o que você aprendeu com ela.</p>
+                </div>
+                <div class="anexos">
+                  <span class="anexos__rotulo mono">Anexos</span>
+                  <div class="anexos__lista">
+                    <a href="assets/arquivos/matematica/lista-funcoes.pdf" download class="anexo">
+                      <span class="anexo__tipo">PDF</span>
+                      <span class="anexo__nome">nome-do-arquivo.pdf</span>
+                      <span class="anexo__seta" aria-hidden="true">↓</span>
+                    </a>
+                    <a href="https://github.com/seu-usuario/nome-do-repositorio" target="_blank" rel="noopener" class="anexo">
+                      <span class="anexo__tipo">LINK</span>
+                      <span class="anexo__nome">Repositório no GitHub</span>
+                      <span class="anexo__seta" aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="container rodape__inner">
+    <p class="rodape__direitos">© 2026 Victor Morsoletto de Oliveira. Todos os direitos reservados.</p>
+    <nav class="rodape__links" aria-label="Links do rodapé">
+      <a href="index.html">Início</a>
+      <a href="curriculo.html">Currículo</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/js/estrelas.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/animacoes.js" defer></script>
+</body>
+</html>

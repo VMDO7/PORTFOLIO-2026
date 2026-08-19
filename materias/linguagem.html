@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Página de Linguagens do portfólio escolar de Victor Morsoletto de Oliveira: Português, Literatura, Inglês, Artes e Educação Física, trimestre a trimestre.">
+  <title>Linguagens — Victor Morsoletto de Oliveira</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500&family=Sora:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body data-page="materias" data-subject="linguagem">
+
+  <canvas id="estrelas" aria-hidden="true"></canvas>
+  <div class="barra-progresso" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="../index.html" class="marca">
+        <span class="marca__quadro" aria-hidden="true">VM</span>
+        <span class="marca__textos">
+          <span class="marca__nome">Victor Morsoletto</span>
+          <span class="marca__sub">Portfólio do estudante</span>
+        </span>
+      </a>
+
+      <button class="nav__burguer" type="button" aria-label="Abrir menu" aria-expanded="false"
+        aria-controls="menu-principal">
+        <span class="nav__burguer-barra"></span>
+        <span class="nav__burguer-barra"></span>
+        <span class="nav__burguer-barra"></span>
+      </button>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__lista" id="menu-principal">
+          <li class="nav__item">
+            <a href="../index.html" class="nav__link" data-nav="inicio">Início</a>
+          </li>
+          <li class="nav__item nav__item--dropdown">
+            <a href="../index.html#materias" class="nav__link" data-nav="materias">Matérias</a>
+            <div class="nav__submenu vidro">
+              <ul class="nav__submenu-lista">
+                <li><a href="linguagem.html" class="nav__submenu-item nav__submenu-item--linguagem"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Linguagens</a></li>
+                <li><a href="humanas.html" class="nav__submenu-item nav__submenu-item--humanas"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Humanas</a></li>
+                <li><a href="natureza.html" class="nav__submenu-item nav__submenu-item--natureza"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Natureza</a></li>
+                <li><a href="matematica.html" class="nav__submenu-item nav__submenu-item--matematica"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Matemática</a></li>
+                <li><a href="tecnico.html" class="nav__submenu-item nav__submenu-item--tecnico"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Técnico</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav__item"><a href="../curriculo.html" class="nav__link" data-nav="curriculo">Currículo</a></li>
+          <li class="nav__item"><a href="../contato.html" class="nav__link" data-nav="contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <header class="materia-cabecalho container">
+      <span class="sobrancelha reveal">
+        <span class="sobrancelha__ponto" aria-hidden="true"></span>
+        ÁREA DE ESTUDO
+      </span>
+      <h1 class="materia-cabecalho__titulo" data-split>Linguagens</h1>
+      <span class="materia-cabecalho__fio" aria-hidden="true"></span>
+      <!-- ===== EDITE AQUI: linha de contexto da matéria ===== -->
+      <p class="materia-cabecalho__linha reveal">
+        Português, Literatura, Inglês— o que venho estudando, trimestre a
+        trimestre, nas disciplinas de Linguagens.
+      </p>
+      <!-- ===== FIM EDITE AQUI ===== -->
+    </header>
+
+    <section class="secao">
+      <div class="container">
+
+        <div class="abas" role="tablist" aria-label="Trimestres">
+          <button class="aba is-ativo" type="button" data-grupo="linguagem-trimestre" data-alvo="ling-t1">1º
+            Trimestre</button>
+          <button class="aba" type="button" data-grupo="linguagem-trimestre" data-alvo="ling-t2">2º Trimestre</button>
+          <button class="aba" type="button" data-grupo="linguagem-trimestre" data-alvo="ling-t3">3º Trimestre</button>
+        </div>
+
+        <!-- ===================== 1º TRIMESTRE ===================== -->
+        <div class="painel is-ativo" id="ling-t1" data-painel>
+
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Interpretação de textos narrativos, com foco no Realismo e nos contos de
+                Machado de Assis. Em Inglês, revisão de tempos verbais e leitura de textos curtos.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Análise escrita do conto "A Cartomante" e exercícios de compreensão em
+                Inglês sobre textos jornalísticos.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Aprendi a ler nas entrelinhas e a defender uma interpretação com argumentos
+                do próprio texto, não só opinião.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T01</span>
+                <span class="tarefa__titulo">Análise do conto "A Cartomante"</span>
+                <span class="tarefa__data mono">18/03/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Individual</span>
+                      <span class="tag">Nota: 9,2</span>
+                      <span class="tag">Profa. Marina</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Uma análise literária do conto "A Cartomante", de
+                        Machado de Assis, discutindo o papel do destino e da ironia na narrativa.</p>
+                      <p><strong>Como eu fiz:</strong> Reli o conto destacando as passagens sobre coincidência e
+                        superstição, e estruturei a análise em introdução, desenvolvimento com citações e conclusão.</p>
+                      <p><strong>O que aprendi:</strong> A perceber como Machado de Assis usa a ironia para comentar
+                        comportamentos humanos sem parecer óbvio, e a organizar melhor uma análise literária.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/linguagem/analise-cartomante.pdf" download class="anexo">
+                          <span class="anexo__tipo">PDF</span>
+                          <span class="anexo__nome">analise-cartomante.pdf</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+        </div>
+
+        <!-- ===================== 2º TRIMESTRE ===================== -->
+        <div class="painel" id="ling-t2" data-painel>
+
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Estudei o gênero manifesto, o Modernismo brasileiro, a produção de textos em inglês e a estrutura da redação dissertativa do ENEM.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Produzi um manifesto digital em grupo, um trabalho em inglês sobre minhas preferências artísticas e uma redação no modelo ENEM.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Aprendi a argumentar melhor, organizar minhas ideias em textos e expressar minhas opiniões de forma mais clara e criativa.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T01</span>
+                <span class="tarefa__titulo">Videomanifesto</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Grupo</span>
+                      <span class="tag">H3</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>Oque foi feito nesta Atividade:</strong> Nesta atividade, conheci o gênero
+                        argumentativo
+                        manifesto por meio do estudo do Manifesto Pau-Brasil e do Manifesto Antropófago, de Oswald de
+                        Andrade. Aprendi como os manifestos utilizam uma linguagem crítica, provocativa e criativa para
+                        defender ideias e questionar a sociedade. Também identifiquei características desse gênero, como
+                        argumentação, posicionamento, frases de impacto e chamada à ação. Por fim, em grupo, criamos um
+                        manifesto contemporâneo em formato de vídeo, utilizando criatividade, argumentação e recursos
+                        audiovisuais para apresentar uma mensagem crítica sobre um tema atual.
+                      </p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/linguagem/Victor Morsoletto de Oliveira - Linguagens _ 12_05 _ Manifesto Antropófago e Manifesto Pau-Brasil.pdf"
+                          download class="anexo">
+                          <span class="anexo__tipo">pdf</span>
+                          <span class="anexo__nome">Manifesto Antropófago</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T02</span>
+                <span class="tarefa__titulo">Atividade de inglês: "Que tipo de arte você consome?</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Individual</span>
+                      <span class="tag">H25</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>Oque foi feito nesta Atividade:</strong> Nesta atividade de Inglês, produzi um trabalho
+                        sobre os tipos de arte que eu consumo e sobre minhas preferências. Escolhi um artista, um filme
+                        e uma música favoritos e escrevi sobre suas histórias, características, autores e motivos pelos
+                        quais gosto deles. O trabalho foi feito em inglês, utilizando principalmente o **Simple Past**,
+                        e também incluí imagens relacionadas às obras escolhidas. Com a atividade, pratiquei a
+                        interpretação e a produção de textos em inglês, desenvolvendo a habilidade **H25**.
+                      </p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/linguagem/My Favorite Artists and Works.pdf" download class="anexo">
+                          <span class="anexo__tipo">pdf</span>
+                          <span class="anexo__nome">Atividade Ingles</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T03</span>
+                <span class="tarefa__titulo">
+                  Os perigos do autodiagnóstico de transtornos mentais nas redes sociais no Brasil</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Individual</span>
+                      <span class="tag">H22</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>Oque foi feito nesta Atividade:</strong> Nesta atividade, participei da aplicação do
+                        RED1000, produzindo uma redação no gênero dissertação do ENEM. Primeiro, escrevi o texto à mão
+                        sobre o tema “Os perigos do autodiagnóstico de transtornos mentais nas redes sociais no Brasil”.
+                        Depois, transcrevi a redação para a plataforma RED1000 e encaminhei uma foto da versão física
+                        para validação. A atividade teve como objetivo praticar a escrita, a argumentação e a
+                        organização de uma redação no modelo do ENEM dentro do tempo determinado.
+                      </p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/linguagem/Redação.png" download class="anexo">
+                          <span class="anexo__tipo">pdf</span>
+                          <span class="anexo__nome">Dissertação Enem </span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+        </div>
+
+        <!-- ===================== 3º TRIMESTRE ===================== -->
+        <div class="painel" id="ling-t3" data-painel>
+
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">O movimento Modernista brasileiro em Literatura, incluindo a Semana de Arte
+                Moderna de 1922 e seus principais autores.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Seminário em dupla sobre o Modernismo brasileiro, apresentado para a turma.
+              </p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Aprendi a organizar uma apresentação oral e a sintetizar um tema amplo em
+                poucos slides.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T03</span>
+                <span class="tarefa__titulo">Seminário sobre o Modernismo brasileiro</span>
+                <span class="tarefa__data mono">14/10/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Em dupla</span>
+                      <span class="tag">Nota: 9,0</span>
+                      <span class="tag">Prof. Eduardo</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Apresentar, em dupla, um seminário de 15 minutos
+                        sobre o Modernismo brasileiro, incluindo contexto histórico e autores.</p>
+                      <p><strong>Como eu fiz:</strong> Dividimos o tema com minha dupla: eu fiquei com o contexto
+                        histórico e a Semana de 22, e ela com os principais autores e obras.</p>
+                      <p><strong>O que aprendi:</strong> A trabalhar em dupla dividindo responsabilidades e a falar em
+                        público com mais segurança.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/linguagem/slides-modernismo.pptx" download class="anexo">
+                          <span class="anexo__tipo">PPTX</span>
+                          <span class="anexo__nome">slides-modernismo.pptx</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                        <!-- ===== EDITE AQUI: exemplo de anexo externo (GitHub, Drive, YouTube...) ===== -->
+                        <a href="https://youtu.be/SEU-VIDEO-AQUI" target="_blank" rel="noopener" class="anexo">
+                          <span class="anexo__tipo">LINK</span>
+                          <span class="anexo__nome">Vídeo da apresentação (YouTube)</span>
+                          <span class="anexo__seta" aria-hidden="true">↗</span>
+                        </a>
+                        <!-- ===== FIM EDITE AQUI ===== -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__inner">
+      <p class="rodape__direitos">© 2026 Victor Morsoletto de Oliveira. Todos os direitos reservados.</p>
+      <nav class="rodape__links" aria-label="Links do rodapé">
+        <a href="../index.html">Início</a>
+        <a href="../curriculo.html">Currículo</a>
+        <a href="../contato.html">Contato</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../assets/js/estrelas.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/animacoes.js" defer></script>
+</body>
+
+</html>

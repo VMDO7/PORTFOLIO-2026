@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Página de Matemática do portfólio escolar de Victor Morsoletto de Oliveira: álgebra, geometria, estatística e preparação para o Enem, trimestre a trimestre.">
+<title>Matemática — Victor Morsoletto de Oliveira</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="materias" data-subject="matematica">
+
+<canvas id="estrelas" aria-hidden="true"></canvas>
+<div class="barra-progresso" aria-hidden="true"></div>
+
+<header class="navbar">
+  <div class="navbar__inner">
+    <a href="../index.html" class="marca">
+      <span class="marca__quadro" aria-hidden="true">VM</span>
+      <span class="marca__textos">
+        <span class="marca__nome">Victor Morsoletto</span>
+        <span class="marca__sub">Portfólio do estudante</span>
+      </span>
+    </a>
+
+    <button class="nav__burguer" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+      <span class="nav__burguer-barra"></span>
+      <span class="nav__burguer-barra"></span>
+      <span class="nav__burguer-barra"></span>
+    </button>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <ul class="nav__lista" id="menu-principal">
+        <li class="nav__item">
+          <a href="../index.html" class="nav__link" data-nav="inicio">Início</a>
+        </li>
+        <li class="nav__item nav__item--dropdown">
+          <a href="../index.html#materias" class="nav__link" data-nav="materias">Matérias</a>
+          <div class="nav__submenu vidro">
+            <ul class="nav__submenu-lista">
+              <li><a href="linguagem.html" class="nav__submenu-item nav__submenu-item--linguagem"><span class="nav__submenu-dot" aria-hidden="true"></span>Linguagens</a></li>
+              <li><a href="humanas.html" class="nav__submenu-item nav__submenu-item--humanas"><span class="nav__submenu-dot" aria-hidden="true"></span>Humanas</a></li>
+              <li><a href="natureza.html" class="nav__submenu-item nav__submenu-item--natureza"><span class="nav__submenu-dot" aria-hidden="true"></span>Natureza</a></li>
+              <li><a href="matematica.html" class="nav__submenu-item nav__submenu-item--matematica"><span class="nav__submenu-dot" aria-hidden="true"></span>Matemática</a></li>
+              <li><a href="tecnico.html" class="nav__submenu-item nav__submenu-item--tecnico"><span class="nav__submenu-dot" aria-hidden="true"></span>Técnico</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav__item"><a href="../curriculo.html" class="nav__link" data-nav="curriculo">Currículo</a></li>
+        <li class="nav__item"><a href="../contato.html" class="nav__link" data-nav="contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <header class="materia-cabecalho container">
+    <span class="sobrancelha reveal">
+      <span class="sobrancelha__ponto" aria-hidden="true"></span>
+      ÁREA DE ESTUDO
+    </span>
+    <h1 class="materia-cabecalho__titulo" data-split>Matemática</h1>
+    <span class="materia-cabecalho__fio" aria-hidden="true"></span>
+    <!-- ===== EDITE AQUI: linha de contexto da matéria ===== -->
+    <p class="materia-cabecalho__linha reveal">
+      Álgebra, geometria, estatística e preparação para o Enem — o que venho estudando, trimestre
+      a trimestre.
+    </p>
+    <!-- ===== FIM EDITE AQUI ===== -->
+  </header>
+
+  <section class="secao">
+    <div class="container">
+
+      <div class="abas" role="tablist" aria-label="Trimestres">
+        <button class="aba is-ativo" type="button" data-grupo="matematica-trimestre" data-alvo="mat-t1">1º Trimestre</button>
+        <button class="aba" type="button" data-grupo="matematica-trimestre" data-alvo="mat-t2">2º Trimestre</button>
+        <button class="aba" type="button" data-grupo="matematica-trimestre" data-alvo="mat-t3">3º Trimestre</button>
+      </div>
+
+      <!-- ===================== 1º TRIMESTRE ===================== -->
+      <div class="painel is-ativo" id="mat-t1" data-painel>
+
+        <div class="resumo-grid" data-stagger>
+          <div class="resumo-card vidro reveal">
+            <h3 class="resumo-card__titulo">O que estudei</h3>
+            <p class="resumo-card__texto">Funções do 1º e 2º grau, com foco em gráficos e aplicações.</p>
+          </div>
+          <div class="resumo-card vidro reveal">
+            <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+            <p class="resumo-card__texto">Lista de exercícios sobre funções afim e quadráticas.</p>
+          </div>
+          <div class="resumo-card vidro reveal">
+            <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+            <p class="resumo-card__texto">Consegui relacionar melhor a fórmula de uma função com o formato do seu gráfico.</p>
+          </div>
+        </div>
+
+        <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+        <div class="tarefas-lista">
+          <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+          <article class="tarefa vidro">
+            <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+              <span class="tarefa__codigo">T01</span>
+              <span class="tarefa__titulo">Lista de exercícios: Funções do 1º e 2º grau</span>
+              <span class="tarefa__data mono">17/03/2026</span>
+              <span class="tarefa__seta" aria-hidden="true"></span>
+            </button>
+            <div class="tarefa__corpo-wrapper">
+              <div class="tarefa__corpo-interno">
+                <div class="tarefa__corpo">
+                  <div class="tags">
+                    <span class="tag">Individual</span>
+                    <span class="tag">Nota: 8,9</span>
+                    <span class="tag">Prof. Marcelo</span>
+                  </div>
+                  <div class="tarefa__descricao">
+                    <p><strong>O que o professor pediu:</strong> Resolver quinze exercícios envolvendo funções afim e quadráticas, incluindo a construção de gráficos.</p>
+                    <p><strong>Como eu fiz:</strong> Resolvi os exercícios por etapas, calculando raízes e vértice antes de desenhar cada gráfico à mão.</p>
+                    <p><strong>O que aprendi:</strong> Como o coeficiente de cada termo da função muda o formato e a posição do gráfico.</p>
+                  </div>
+                  <div class="anexos">
+                    <span class="anexos__rotulo mono">Anexos</span>
+                    <div class="anexos__lista">
+                      <a href="../assets/arquivos/matematica/lista-funcoes.pdf" download class="anexo">
+                        <span class="anexo__tipo">PDF</span>
+                        <span class="anexo__nome">lista-funcoes.pdf</span>
+                        <span class="anexo__seta" aria-hidden="true">↓</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+          <!-- ===== FIM EDITE AQUI ===== -->
+        </div>
+      </div>
+
+      <!-- ===================== 2º TRIMESTRE ===================== -->
+      <div class="painel" id="mat-t2" data-painel>
+
+        <div class="resumo-grid" data-stagger>
+          <div class="resumo-card vidro reveal">
+            <h3 class="resumo-card__titulo">O que estudei</h3>
+            <p class="resumo-card__texto">Progressões Aritméticas e Geométricas e suas fórmulas de termo geral e soma.</p>
+          </div>
+          <div class="resumo-card vidro reveal">
+            <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+            <p class="resumo-card__texto">Trabalho em dupla com exemplos e planilha de progressões.</p>
+          </div>
+          <div class="resumo-card vidro reveal">
+            <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+            <p class="resumo-card__texto">Entendi a diferença prática entre crescimento linear (PA) e exponencial (PG).</p>
+          </div>
+        </div>
+
+        <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+        <div class="tarefas-lista">
+          <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+          <article class="tarefa vidro">
+            <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+              <span class="tarefa__codigo">T02</span>
+              <span class="tarefa__titulo">Trabalho: Progressões Aritméticas e Geométricas</span>
+              <span class="tarefa__data mono">24/06/2026</span>
+              <span class="tarefa__seta" aria-hidden="true"></span>
+            </button>
+            <div class="tarefa__corpo-wrapper">
+              <div class="tarefa__corpo-interno">
+                <div class="tarefa__corpo">
+                  <div class="tags">
+                    <span class="tag">Em dupla</span>
+                    <span class="tag">Nota: 9,0</span>
+                    <span class="tag">Prof. Marcelo</span>
+                  </div>
+                  <div class="tarefa__descricao">
+                    <p><strong>O que o professor pediu:</strong> Montar, em dupla, um trabalho com exemplos reais de PA e PG, incluindo uma planilha com os cálculos.</p>
+                    <p><strong>Como eu fiz:</strong> Escolhemos exemplos do cotidiano, como economia e crescimento populacional, e montamos uma planilha com as fórmulas de termo geral e soma.</p>
+                    <p><strong>O que aprendi:</strong> Como progressões geométricas explicam fenômenos de crescimento rápido, como juros compostos.</p>
+                  </div>
+                  <div class="anexos">
+                    <span class="anexos__rotulo mono">Anexos</span>
+                    <div class="anexos__lista">
+                      <a href="../assets/arquivos/matematica/trabalho-progressoes.xlsx" download class="anexo">
+                        <span class="anexo__tipo">XLSX</span>
+                        <span class="anexo__nome">trabalho-progressoes.xlsx</span>
+                        <span class="anexo__seta" aria-hidden="true">↓</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+          <!-- ===== FIM EDITE AQUI ===== -->
+        </div>
+      </div>
+
+      <!-- ===================== 3º TRIMESTRE ===================== -->
+      <div class="painel" id="mat-t3" data-painel>
+
+        <div class="resumo-grid" data-stagger>
+          <div class="resumo-card vidro reveal">
+            <h3 class="resumo-card__titulo">O que estudei</h3>
+            <p class="resumo-card__texto">Revisão geral de matemática básica focada nos temas mais cobrados no Enem.</p>
+          </div>
+          <div class="resumo-card vidro reveal">
+            <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+            <p class="resumo-card__texto">Prova simulada estilo Enem, com resolução comentada.</p>
+          </div>
+          <div class="resumo-card vidro reveal">
+            <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+            <p class="resumo-card__texto">Identifiquei meus pontos fracos para focar os estudos até o vestibular.</p>
+          </div>
+        </div>
+
+        <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+        <div class="tarefas-lista">
+          <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+          <article class="tarefa vidro">
+            <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+              <span class="tarefa__codigo">T03</span>
+              <span class="tarefa__titulo">Prova simulada Enem — Matemática</span>
+              <span class="tarefa__data mono">21/10/2026</span>
+              <span class="tarefa__seta" aria-hidden="true"></span>
+            </button>
+            <div class="tarefa__corpo-wrapper">
+              <div class="tarefa__corpo-interno">
+                <div class="tarefa__corpo">
+                  <div class="tags">
+                    <span class="tag">Individual</span>
+                    <span class="tag">Nota: 8,2</span>
+                    <span class="tag">Prof. Marcelo</span>
+                  </div>
+                  <div class="tarefa__descricao">
+                    <p><strong>O que o professor pediu:</strong> Realizar uma prova simulada com questões no estilo Enem e revisar a resolução comentada em sala.</p>
+                    <p><strong>Como eu fiz:</strong> Fiz o simulado dentro do tempo cronometrado e depois revisei cada questão errada, refazendo a resolução comentada.</p>
+                    <p><strong>O que aprendi:</strong> A gerenciar melhor o tempo durante uma prova longa e a identificar os temas que preciso reforçar.</p>
+                  </div>
+                  <div class="anexos">
+                    <span class="anexos__rotulo mono">Anexos</span>
+                    <div class="anexos__lista">
+                      <a href="../assets/arquivos/matematica/simulado-enem-resolucao.pdf" download class="anexo">
+                        <span class="anexo__tipo">PDF</span>
+                        <span class="anexo__nome">simulado-enem-resolucao.pdf</span>
+                        <span class="anexo__seta" aria-hidden="true">↓</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="container rodape__inner">
+    <p class="rodape__direitos">© 2026 Victor Morsoletto de Oliveira. Todos os direitos reservados.</p>
+    <nav class="rodape__links" aria-label="Links do rodapé">
+      <a href="../index.html">Início</a>
+      <a href="../curriculo.html">Currículo</a>
+      <a href="../contato.html">Contato</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../assets/js/estrelas.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/animacoes.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfólio escolar de Victor Morsoletto de Oliveira, estudante do 3º ano do Ensino Médio Técnico em Florianópolis (SC). Trabalhos, tarefas e materiais organizados por matéria e trimestre.">
+  <title>Victor Morsoletto de Oliveira — Portfólio do Estudante</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500&family=Sora:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="inicio">
+
+  <canvas id="estrelas" aria-hidden="true"></canvas>
+  <div class="barra-progresso" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="marca">
+        <span class="marca__quadro" aria-hidden="true">VM</span>
+        <span class="marca__textos">
+          <span class="marca__nome">Victor Morsoletto</span>
+          <span class="marca__sub">Portfólio do estudante</span>
+        </span>
+      </a>
+
+      <button class="nav__burguer" type="button" aria-label="Abrir menu" aria-expanded="false"
+        aria-controls="menu-principal">
+        <span class="nav__burguer-barra"></span>
+        <span class="nav__burguer-barra"></span>
+        <span class="nav__burguer-barra"></span>
+      </button>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__lista" id="menu-principal">
+          <li class="nav__item">
+            <a href="index.html" class="nav__link" data-nav="inicio">Início</a>
+          </li>
+          <li class="nav__item nav__item--dropdown">
+            <a href="index.html#materias" class="nav__link" data-nav="materias">Matérias</a>
+            <div class="nav__submenu vidro">
+              <ul class="nav__submenu-lista">
+                <li><a href="materias/linguagem.html" class="nav__submenu-item nav__submenu-item--linguagem"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Linguagens</a></li>
+                <li><a href="materias/humanas.html" class="nav__submenu-item nav__submenu-item--humanas"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Humanas</a></li>
+                <li><a href="materias/natureza.html" class="nav__submenu-item nav__submenu-item--natureza"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Natureza</a></li>
+                <li><a href="materias/matematica.html" class="nav__submenu-item nav__submenu-item--matematica"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Matemática</a></li>
+                <li><a href="materias/tecnico.html" class="nav__submenu-item nav__submenu-item--tecnico"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Técnico</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav__item"><a href="curriculo.html" class="nav__link" data-nav="curriculo">Currículo</a></li>
+          <li class="nav__item"><a href="contato.html" class="nav__link" data-nav="contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <br>
+    <!-- ================= HERO ================= -->
+    <section class="hero container">
+      <div class="hero__spotlight" aria-hidden="true"></div>
+
+      <div class="hero__conteudo" data-stagger>
+        <span class="sobrancelha reveal">
+          <span class="sobrancelha__ponto" aria-hidden="true"></span>
+          PORTFÓLIO · 2026
+        </span>
+
+        <h1 class="hero__nome">
+          <span class="hero__nome-linha" data-split>Victor</span>
+          <span class="hero__nome-linha hero__nome-linha--destaque" data-split>Morsoletto</span>
+        </h1>
+
+        <p class="hero__funcao">
+          <span class="hero__funcao-texto"></span><span class="hero__cursor" aria-hidden="true"></span>
+        </p>
+
+        <!-- ===== EDITE AQUI: parágrafo de apresentação do hero ===== -->
+        <p class="hero__paragrafo reveal">
+          Estudante do 3º ano do Ensino Médio Técnico em Florianópolis, dividindo o tempo entre o
+          vestibular para Engenharia Civil e o curso técnico em Desenvolvimento de Sistemas. Este
+          espaço reúne, matéria a matéria e trimestre a trimestre, o que venho estudando, produzindo
+          e aprendendo ao longo do ano.
+        </p>
+        <!-- ===== FIM EDITE AQUI ===== -->
+
+        <div class="hero__botoes reveal">
+          <a href="#materias" class="btn btn--solido magnetico">Ver matérias</a>
+          <a href="curriculo.html" class="btn btn--vazado">Ver currículo</a>
+        </div>
+
+        <div class="hero__scroll" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__foto-col reveal" data-delay="200">
+        <div class="hero__foto-halo" aria-hidden="true"></div>
+        <div class="hero__foto-moldura">
+          <!-- ===== EDITE AQUI: troque assets/img/foto.jpg pela sua foto (mantenha proporção 4:5) ===== -->
+          <img src="assets/img/Foto-minha.jpeg" alt="Foto de Victor Morsoletto de Oliveira" class="hero__foto">
+          <div class="hero__foto-gradiente" aria-hidden="true"></div>
+          <p class="hero__foto-legenda">
+            Florianópolis · SC<br>
+            <strong>Victor Morsoletto de Oliveira</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE MIM ================= -->
+    <section class="secao" id="sobre">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <span class="sobrancelha reveal">
+            <span class="sobrancelha__ponto" aria-hidden="true"></span>
+            QUEM SOU EU
+          </span>
+          <h2 class="secao__titulo" data-split>Sobre mim</h2>
+        </div>
+
+        <div class="sobre">
+          <div class="sobre__historia reveal" data-delay="80">
+            <!-- ===== EDITE AQUI: história pessoal, em 3 parágrafos ===== -->
+            <p>
+              Sou carioca, nascido em 11 de março de 2009, em meio às belezas e desafios da cidade maravilhosa, o Rio de
+              Janeiro. Desde cedo, o basquete se tornou minha paixão, uma fonte de alegria e disciplina que me acompanha
+              em cada lance. Além das quadras, dedico parte do meu tempo à academia, buscando manter corpo e mente
+              saudáveis, explorando os limites do meu potencial físico. Acredito na importância de cuidar do meu
+              bem-estar para enfrentar os desafios da vida com vigor e determinação. Muitos dizem que sou bonito, mas a
+              verdadeira beleza para mim reside na força da minha família e nas bênçãos que recebemos. Minha mãe
+              enfrentou uma batalha contra o câncer, uma jornada difícil que nos uniu ainda mais como família. Com fé,
+              amor e determinação, ela superou a doença, e hoje estamos todos bem, gratos pela vida e pelas lições
+              aprendidas. Além disso, sou cristão, e minha fé é o alicerce que me sustenta em todos os momentos. Tenho
+              pai, mãe e um irmão, pilares essenciais que me apoiam e me inspiram a ser uma pessoa melhor a cada dia.
+              Unidos pelo amor e pela fé, seguimos juntos, enfrentando os desafios e celebrando as bênçãos da vida.
+            </p>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+
+          <div class="sobre__fatos vidro reveal" data-delay="180" data-parallax="0.06">
+            <div class="fatos__linha">
+              <span class="fatos__rotulo mono">Nome</span>
+              <span class="fatos__valor">Victor Morsoletto de Oliveira</span>
+            </div>
+            <div class="fatos__linha">
+              <span class="fatos__rotulo mono">Turma</span>
+              <span class="fatos__valor">3º ano · Turma 3A</span>
+            </div>
+            <div class="fatos__linha">
+              <span class="fatos__rotulo mono">Cidade</span>
+              <span class="fatos__valor">Florianópolis · SC</span>
+            </div>
+            <div class="fatos__linha">
+              <span class="fatos__rotulo mono">Objetivo</span>
+              <span class="fatos__valor">Ciencia da Computação</span>
+            </div>
+            <div class="fatos__linha">
+              <span class="fatos__rotulo mono">Interesses</span>
+              <span class="fatos__valor">Violão · Academia · Piano · Coding</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MATÉRIAS ================= -->
+    <section class="secao" id="materias">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <span class="sobrancelha reveal">
+            <span class="sobrancelha__ponto" aria-hidden="true"></span>
+            ÁREAS DE ESTUDO
+          </span>
+          <h2 class="secao__titulo" data-split>Matérias</h2>
+        </div>
+
+        <div class="materias-grid" data-stagger>
+          <a href="materias/linguagem.html" class="materia-card vidro reveal">
+            <h3 class="materia-card__titulo">Linguagens</h3>
+            <p class="materia-card__desc">Português, Literatura, Inglês, Artes e Educação Física.</p>
+            <span class="materia-card__abrir">Abrir <span class="materia-card__abrir-seta"
+                aria-hidden="true">→</span></span>
+          </a>
+
+          <a href="materias/humanas.html" class="materia-card vidro reveal">
+            <h3 class="materia-card__titulo">Humanas</h3>
+            <p class="materia-card__desc">História, Geografia, Filosofia e Sociologia.</p>
+            <span class="materia-card__abrir">Abrir <span class="materia-card__abrir-seta"
+                aria-hidden="true">→</span></span>
+          </a>
+
+          <a href="materias/natureza.html" class="materia-card vidro reveal">
+            <h3 class="materia-card__titulo">Natureza</h3>
+            <p class="materia-card__desc">Biologia, Física e Química.</p>
+            <span class="materia-card__abrir">Abrir <span class="materia-card__abrir-seta"
+                aria-hidden="true">→</span></span>
+          </a>
+
+          <a href="materias/matematica.html" class="materia-card vidro reveal">
+            <h3 class="materia-card__titulo">Matemática</h3>
+            <p class="materia-card__desc">Álgebra, geometria, estatística e preparação para o Enem.</p>
+            <span class="materia-card__abrir">Abrir <span class="materia-card__abrir-seta"
+                aria-hidden="true">→</span></span>
+          </a>
+
+          <a href="materias/tecnico.html" class="materia-card vidro reveal">
+            <h3 class="materia-card__titulo">Técnico</h3>
+            <p class="materia-card__desc">Internet das Coisas, Programação de Aplicativos e Desenvolvimento de Sistemas.
+            </p>
+            <span class="materia-card__abrir">Abrir <span class="materia-card__abrir-seta"
+                aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ATALHOS ================= -->
+    <section class="secao">
+      <div class="container">
+        <div class="atalhos-grid" data-stagger>
+          <a href="curriculo.html" class="atalho-card vidro reveal">
+            <h3 class="atalho-card__titulo">Currículo</h3>
+            <p class="atalho-card__desc">Trajetória, habilidades técnicas e projetos desenvolvidos ao longo do curso.
+            </p>
+            <span class="atalho-card__link mono">Ver currículo completo →</span>
+          </a>
+
+          <a href="contato.html" class="atalho-card vidro reveal">
+            <h3 class="atalho-card__titulo">Contato</h3>
+            <p class="atalho-card__desc">Formas de entrar em contato comigo para conversar sobre estudos ou projetos.
+            </p>
+            <span class="atalho-card__link mono">Ver contato →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__inner">
+      <p class="rodape__direitos">© 2026 Victor Morsoletto de Oliveira. Todos os direitos reservados.</p>
+      <nav class="rodape__links" aria-label="Links do rodapé">
+        <a href="index.html">Início</a>
+        <a href="curriculo.html">Currículo</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/estrelas.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/animacoes.js" defer></script>
+</body>
+
+</html>

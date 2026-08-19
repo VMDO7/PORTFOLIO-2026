@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Currículo escolar de Victor Morsoletto de Oliveira: trajetória no Ensino Médio Técnico, habilidades em programação e projetos desenvolvidos.">
+<title>Currículo — Victor Morsoletto de Oliveira</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="curriculo">
+
+<canvas id="estrelas" aria-hidden="true"></canvas>
+<div class="barra-progresso" aria-hidden="true"></div>
+
+<header class="navbar">
+  <div class="navbar__inner">
+    <a href="index.html" class="marca">
+      <span class="marca__quadro" aria-hidden="true">VM</span>
+      <span class="marca__textos">
+        <span class="marca__nome">Victor Morsoletto</span>
+        <span class="marca__sub">Portfólio do estudante</span>
+      </span>
+    </a>
+
+    <button class="nav__burguer" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+      <span class="nav__burguer-barra"></span>
+      <span class="nav__burguer-barra"></span>
+      <span class="nav__burguer-barra"></span>
+    </button>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <ul class="nav__lista" id="menu-principal">
+        <li class="nav__item">
+          <a href="index.html" class="nav__link" data-nav="inicio">Início</a>
+        </li>
+        <li class="nav__item nav__item--dropdown">
+          <a href="index.html#materias" class="nav__link" data-nav="materias">Matérias</a>
+          <div class="nav__submenu vidro">
+            <ul class="nav__submenu-lista">
+              <li><a href="materias/linguagem.html" class="nav__submenu-item nav__submenu-item--linguagem"><span class="nav__submenu-dot" aria-hidden="true"></span>Linguagens</a></li>
+              <li><a href="materias/humanas.html" class="nav__submenu-item nav__submenu-item--humanas"><span class="nav__submenu-dot" aria-hidden="true"></span>Humanas</a></li>
+              <li><a href="materias/natureza.html" class="nav__submenu-item nav__submenu-item--natureza"><span class="nav__submenu-dot" aria-hidden="true"></span>Natureza</a></li>
+              <li><a href="materias/matematica.html" class="nav__submenu-item nav__submenu-item--matematica"><span class="nav__submenu-dot" aria-hidden="true"></span>Matemática</a></li>
+              <li><a href="materias/tecnico.html" class="nav__submenu-item nav__submenu-item--tecnico"><span class="nav__submenu-dot" aria-hidden="true"></span>Técnico</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav__item"><a href="curriculo.html" class="nav__link" data-nav="curriculo">Currículo</a></li>
+        <li class="nav__item"><a href="contato.html" class="nav__link" data-nav="contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <header class="materia-cabecalho container">
+    <span class="sobrancelha reveal">
+      <span class="sobrancelha__ponto" aria-hidden="true"></span>
+      TRAJETÓRIA E HABILIDADES
+    </span>
+    <h1 class="materia-cabecalho__titulo" data-split>Currículo</h1>
+    <span class="materia-cabecalho__fio" aria-hidden="true"></span>
+    <!-- ===== EDITE AQUI: linha de contexto do currículo ===== -->
+    <p class="materia-cabecalho__linha reveal">
+      Um resumo da minha trajetória no Ensino Médio Técnico, das habilidades em programação que
+      venho desenvolvendo e dos projetos que já construí — dentro e fora da escola.
+    </p>
+    <!-- ===== FIM EDITE AQUI ===== -->
+  </header>
+
+  <section class="secao">
+    <div class="container">
+      <div class="curriculo-grid">
+
+        <!-- ===== LINHA DO TEMPO ===== -->
+        <div>
+          <h2 class="tarefas-titulo" data-split>Trajetória</h2>
+          <div class="linha-tempo">
+            <!-- ===== EDITE AQUI: itens da linha do tempo ===== -->
+            <div class="linha-tempo__item">
+              <span class="linha-tempo__losango" aria-hidden="true"></span>
+              <span class="linha-tempo__periodo mono">2024</span>
+              <h3 class="linha-tempo__cargo">Início do Ensino Médio Técnico</h3>
+              <p class="linha-tempo__desc">
+                Matrícula no curso técnico, com as primeiras disciplinas introdutórias de
+                tecnologia somadas à base do Ensino Médio regular.
+              </p>
+            </div>
+
+            <div class="linha-tempo__item">
+              <span class="linha-tempo__losango" aria-hidden="true"></span>
+              <span class="linha-tempo__periodo mono">2025</span>
+              <h3 class="linha-tempo__cargo">Aprofundamento no curso técnico</h3>
+              <p class="linha-tempo__desc">
+                Início das disciplinas de Internet das Coisas, Programação de Aplicativos e
+                Desenvolvimento de Sistemas, com os primeiros projetos práticos em equipe.
+              </p>
+            </div>
+
+            <div class="linha-tempo__item">
+              <span class="linha-tempo__losango" aria-hidden="true"></span>
+              <span class="linha-tempo__periodo mono">2026</span>
+              <h3 class="linha-tempo__cargo">3º ano — reta final</h3>
+              <p class="linha-tempo__desc">
+                Turma 3A. Preparação para o vestibular de Engenharia Civil em paralelo com o
+                projeto integrador do curso técnico e a conclusão do Ensino Médio.
+              </p>
+            </div>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+        </div>
+
+        <!-- ===== HABILIDADES DE PROGRAMAÇÃO ===== -->
+        <div>
+          <h2 class="tarefas-titulo" data-split>Habilidades de programação</h2>
+          <div class="habilidades" data-stagger>
+            <!-- ===== EDITE AQUI: nível de cada habilidade (data-nivel e data-contar em %) ===== -->
+            <div class="habilidade reveal">
+              <div class="habilidade__topo">
+                <span class="habilidade__nome">HTML</span>
+                <span class="habilidade__porcentagem" data-contar="85">0%</span>
+              </div>
+              <div class="habilidade__barra" data-nivel="85">
+                <div class="habilidade__progresso"></div>
+              </div>
+            </div>
+
+            <div class="habilidade reveal">
+              <div class="habilidade__topo">
+                <span class="habilidade__nome">CSS</span>
+                <span class="habilidade__porcentagem" data-contar="80">0%</span>
+              </div>
+              <div class="habilidade__barra" data-nivel="80">
+                <div class="habilidade__progresso"></div>
+              </div>
+            </div>
+
+            <div class="habilidade reveal">
+              <div class="habilidade__topo">
+                <span class="habilidade__nome">JavaScript</span>
+                <span class="habilidade__porcentagem" data-contar="70">0%</span>
+              </div>
+              <div class="habilidade__barra" data-nivel="70">
+                <div class="habilidade__progresso"></div>
+              </div>
+            </div>
+
+            <div class="habilidade reveal">
+              <div class="habilidade__topo">
+                <span class="habilidade__nome">Python</span>
+                <span class="habilidade__porcentagem" data-contar="65">0%</span>
+              </div>
+              <div class="habilidade__barra" data-nivel="65">
+                <div class="habilidade__progresso"></div>
+              </div>
+            </div>
+
+            <div class="habilidade reveal">
+              <div class="habilidade__topo">
+                <span class="habilidade__nome">SQL</span>
+                <span class="habilidade__porcentagem" data-contar="60">0%</span>
+              </div>
+              <div class="habilidade__barra" data-nivel="60">
+                <div class="habilidade__progresso"></div>
+              </div>
+            </div>
+
+            <div class="habilidade reveal">
+              <div class="habilidade__topo">
+                <span class="habilidade__nome">Git</span>
+                <span class="habilidade__porcentagem" data-contar="55">0%</span>
+              </div>
+              <div class="habilidade__barra" data-nivel="55">
+                <div class="habilidade__progresso"></div>
+              </div>
+            </div>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJETOS ================= -->
+  <section class="secao">
+    <div class="container">
+      <div class="secao__cabecalho">
+        <span class="sobrancelha reveal">
+          <span class="sobrancelha__ponto" aria-hidden="true"></span>
+          PROJETOS
+        </span>
+        <h2 class="secao__titulo" data-split>Projetos desenvolvidos</h2>
+      </div>
+
+      <div class="projetos-grid" data-stagger>
+        <!-- ===== EDITE AQUI: cartões de projeto ===== -->
+        <div class="projeto-card vidro reveal">
+          <h3 class="projeto-card__titulo">Sensor de temperatura com Arduino</h3>
+          <p class="projeto-card__desc">
+            Protótipo de Internet das Coisas que lê a temperatura ambiente e exibe os dados em
+            tempo real, desenvolvido na disciplina técnica.
+          </p>
+          <div class="tags">
+            <span class="tag">Arduino</span>
+            <span class="tag">C/C++</span>
+            <span class="tag">IoT</span>
+          </div>
+        </div>
+
+        <div class="projeto-card vidro reveal">
+          <h3 class="projeto-card__titulo">App de lista de tarefas</h3>
+          <p class="projeto-card__desc">
+            Aplicativo mobile simples para organização de tarefas do dia a dia, com interface
+            desenhada e implementada em sala.
+          </p>
+          <div class="tags">
+            <span class="tag">Kotlin</span>
+            <span class="tag">Android</span>
+            <span class="tag">UI/UX</span>
+          </div>
+        </div>
+
+        <div class="projeto-card vidro reveal">
+          <h3 class="projeto-card__titulo">Sistema de cadastro de alunos</h3>
+          <p class="projeto-card__desc">
+            Sistema web para cadastro e consulta de alunos, com banco de dados relacional
+            modelado do zero para a disciplina de Desenvolvimento de Sistemas.
+          </p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+        <!-- ===== FIM EDITE AQUI ===== -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ALÉM DO CÓDIGO ================= -->
+  <section class="secao">
+    <div class="container">
+      <div class="secao__cabecalho">
+        <span class="sobrancelha reveal">
+          <span class="sobrancelha__ponto" aria-hidden="true"></span>
+          FORA DA ESCOLA
+        </span>
+        <h2 class="secao__titulo" data-split>Além do código</h2>
+      </div>
+
+      <div class="extras-grid" data-stagger>
+        <!-- ===== EDITE AQUI: cartões de "além do código" ===== -->
+        <div class="extra-card vidro reveal">
+          <h3 class="extra-card__titulo">Inglês</h3>
+          <p class="extra-card__desc">Nível intermediário, usado no dia a dia para estudar documentações técnicas e conteúdos de programação.</p>
+        </div>
+
+        <div class="extra-card vidro reveal">
+          <h3 class="extra-card__titulo">Violão</h3>
+          <p class="extra-card__desc">Toco violão nas horas livres e participo da equipe de música na igreja aos fins de semana.</p>
+        </div>
+
+        <div class="extra-card vidro reveal">
+          <h3 class="extra-card__titulo">Engenharia Civil</h3>
+          <p class="extra-card__desc">Objetivo para depois do Ensino Médio: unir a base técnica em tecnologia com a formação em Engenharia Civil.</p>
+        </div>
+        <!-- ===== FIM EDITE AQUI ===== -->
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="container rodape__inner">
+    <p class="rodape__direitos">© 2026 Victor Morsoletto de Oliveira. Todos os direitos reservados.</p>
+    <nav class="rodape__links" aria-label="Links do rodapé">
+      <a href="index.html">Início</a>
+      <a href="curriculo.html">Currículo</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/js/estrelas.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/animacoes.js" defer></script>
+</body>
+</html>

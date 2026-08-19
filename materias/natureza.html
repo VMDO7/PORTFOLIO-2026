@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Página de Natureza do portfólio escolar de Victor Morsoletto de Oliveira: Biologia, Física e Química, trimestre a trimestre.">
+  <title>Natureza — Victor Morsoletto de Oliveira</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500&family=Sora:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body data-page="materias" data-subject="natureza">
+
+  <canvas id="estrelas" aria-hidden="true"></canvas>
+  <div class="barra-progresso" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="../index.html" class="marca">
+        <span class="marca__quadro" aria-hidden="true">VM</span>
+        <span class="marca__textos">
+          <span class="marca__nome">Victor Morsoletto</span>
+          <span class="marca__sub">Portfólio do estudante</span>
+        </span>
+      </a>
+
+      <button class="nav__burguer" type="button" aria-label="Abrir menu" aria-expanded="false"
+        aria-controls="menu-principal">
+        <span class="nav__burguer-barra"></span>
+        <span class="nav__burguer-barra"></span>
+        <span class="nav__burguer-barra"></span>
+      </button>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__lista" id="menu-principal">
+          <li class="nav__item">
+            <a href="../index.html" class="nav__link" data-nav="inicio">Início</a>
+          </li>
+          <li class="nav__item nav__item--dropdown">
+            <a href="../index.html#materias" class="nav__link" data-nav="materias">Matérias</a>
+            <div class="nav__submenu vidro">
+              <ul class="nav__submenu-lista">
+                <li><a href="linguagem.html" class="nav__submenu-item nav__submenu-item--linguagem"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Linguagens</a></li>
+                <li><a href="humanas.html" class="nav__submenu-item nav__submenu-item--humanas"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Humanas</a></li>
+                <li><a href="natureza.html" class="nav__submenu-item nav__submenu-item--natureza"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Natureza</a></li>
+                <li><a href="matematica.html" class="nav__submenu-item nav__submenu-item--matematica"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Matemática</a></li>
+                <li><a href="tecnico.html" class="nav__submenu-item nav__submenu-item--tecnico"><span
+                      class="nav__submenu-dot" aria-hidden="true"></span>Técnico</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav__item"><a href="../curriculo.html" class="nav__link" data-nav="curriculo">Currículo</a></li>
+          <li class="nav__item"><a href="../contato.html" class="nav__link" data-nav="contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <header class="materia-cabecalho container">
+      <span class="sobrancelha reveal">
+        <span class="sobrancelha__ponto" aria-hidden="true"></span>
+        ÁREA DE ESTUDO
+      </span>
+      <h1 class="materia-cabecalho__titulo" data-split>Natureza</h1>
+      <span class="materia-cabecalho__fio" aria-hidden="true"></span>
+      <!-- ===== EDITE AQUI: linha de contexto da matéria ===== -->
+      <p class="materia-cabecalho__linha reveal">
+        Biologia, Física e Química — o que venho estudando, trimestre a trimestre, nas disciplinas
+        de Ciências da Natureza.
+      </p>
+      <!-- ===== FIM EDITE AQUI ===== -->
+    </header>
+
+    <section class="secao">
+      <div class="container">
+
+        <div class="abas" role="tablist" aria-label="Trimestres">
+          <button class="aba is-ativo" type="button" data-grupo="natureza-trimestre" data-alvo="nat-t1">1º
+            Trimestre</button>
+          <button class="aba" type="button" data-grupo="natureza-trimestre" data-alvo="nat-t2">2º Trimestre</button>
+          <button class="aba" type="button" data-grupo="natureza-trimestre" data-alvo="nat-t3">3º Trimestre</button>
+        </div>
+
+        <!-- ===================== 1º TRIMESTRE ===================== -->
+        <div class="painel is-ativo" id="nat-t1" data-painel>
+
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Densidade e propriedades físicas dos líquidos, em Física; introdução à
+                Química orgânica.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Experimento em dupla sobre densidade de líquidos, com relatório.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Aprendi a documentar um experimento científico de forma clara, com hipótese,
+                procedimento e conclusão.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T01</span>
+                <span class="tarefa__titulo">Relatório de experimento: Densidade de líquidos</span>
+                <span class="tarefa__data mono">21/03/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Em dupla</span>
+                      <span class="tag">Nota: 9,3</span>
+                      <span class="tag">Prof. André</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Realizar um experimento prático comparando a
+                        densidade de diferentes líquidos e entregar um relatório científico.</p>
+                      <p><strong>Como eu fiz:</strong> Fizemos o experimento em laboratório com água, óleo e álcool,
+                        medimos massa e volume, e calculamos a densidade de cada um.</p>
+                      <p><strong>O que aprendi:</strong> A relação entre densidade e a formação de camadas visíveis
+                        quando líquidos diferentes são misturados.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/natureza/relatorio-densidade.pdf" download class="anexo">
+                          <span class="anexo__tipo">PDF</span>
+                          <span class="anexo__nome">relatorio-densidade.pdf</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+        </div>
+
+        <!-- ===================== 2º TRIMESTRE ===================== -->
+        <div class="painel" id="nat-t2" data-painel>
+
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Leis de Newton e suas aplicações em situações do cotidiano.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Lista de exercícios resolvidos sobre as três Leis de Newton.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Fixei melhor como identificar forças em problemas de física.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T01</span>
+                <span class="tarefa__titulo">ELETRICIDADE E O CORPO HUMANO</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Grupo</span>
+                      <span class="tag">C1</span>
+                      <span class="tag">H3</span>
+                      <span class="tag">H4</span>
+                      <span class="tag">C2</span>
+                      <span class="tag">H12</span>
+                      <span class="tag">C4</span>
+                      <span class="tag">H23</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que foi feito na atividade:</strong>Nesta atividade, concluí os estudos sobre Saúde e
+                        comecei a aprender sobre a relação entre a eletricidade e o corpo humano. Realizei o relatório
+                        individual sobre o projeto Saúde em Foco, a Lista Geekie e a cartilha “Eletricidade e o Corpo
+                        Humano”, que passou a fazer parte do meu portfólio.
+
+                        Durante as atividades, aprendi a relacionar os conhecimentos de Ciências da Natureza com
+                        situações do cotidiano, entendendo melhor os efeitos da eletricidade no corpo humano e a
+                        importância de tomar cuidados para prevenir acidentes e preservar a saúde.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/natureza/trabalho.pdf" download class="anexo">
+                          <span class="anexo__tipo">PDF</span>
+                          <span class="anexo__nome">ELETRICIDADE E O CORPO HUMANO </span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T02</span>
+                <span class="tarefa__titulo">Mural interativo
+                </span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Grupo</span>
+                      <span class="tag">C2</span>
+                      <span class="tag">C3</span>
+                      <span class="tag">H11>
+                        <span class="tag">H18</span>
+                        <span class="tag">C4</span>
+                        <span class="tag">H23</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que foi feito na atividade:</strong>Para realizar essa atividade, participei da
+                        produção de um mural científico sobre a relação entre meio ambiente e saúde. Pesquisei
+                        informações sobre como fatores ambientais podem influenciar a saúde das pessoas e ajudei na
+                        organização e produção dos materiais. Também participei da montagem e fixação do mural,
+                        contribuindo para que as informações ficassem claras e pudessem conscientizar a comunidade
+                        escolar sobre a importância de cuidar do meio ambiente e da saúde.
+
+                      </p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/natureza/" download class="anexo">
+                          <span class="anexo__tipo">PDF</span>
+                          <span class="anexo__nome">Não tirei foto da minha parte ;-; </span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T02</span>
+                <span class="tarefa__titulo">Mural interativo
+                </span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Grupo</span>
+                      <span class="tag">C2</span>
+                      <span class="tag">C3</span>
+                      <span class="tag">H11>
+                        <span class="tag">H18</span>
+                        <span class="tag">C4</span>
+                        <span class="tag">H23</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que foi feito na atividade:</strong>Para realizar essa atividade, participei da
+                        produção de um mural científico sobre a relação entre meio ambiente e saúde. Pesquisei
+                        informações sobre como fatores ambientais podem influenciar a saúde das pessoas e ajudei na
+                        organização e produção dos materiais. Também participei da montagem e fixação do mural,
+                        contribuindo para que as informações ficassem claras e pudessem conscientizar a comunidade
+                        escolar sobre a importância de cuidar do meio ambiente e da saúde.
+
+                      </p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/natureza/" download class="anexo">
+                          <span class="anexo__tipo">PDF</span>
+                          <span class="anexo__nome">Não tirei foto da minha parte ;-; </span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+        </div>
+
+        <!-- ===================== 3º TRIMESTRE ===================== -->
+        <div class="painel" id="nat-t3" data-painel>
+
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Química ambiental e processos de purificação da água.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Projeto de feira de ciências em dupla: filtro de água caseiro.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Aprendi a aplicar conceitos de química na construção de uma solução prática
+                e sustentável.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T03</span>
+                <span class="tarefa__titulo">Projeto de feira de ciências: Filtro de água caseiro</span>
+                <span class="tarefa__data mono">19/10/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Em dupla</span>
+                      <span class="tag">Nota: 9,5</span>
+                      <span class="tag">Profa. Juliana</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Desenvolver um projeto prático para a feira de
+                        ciências da escola relacionado a sustentabilidade, aplicando conceitos de química.</p>
+                      <p><strong>Como eu fiz:</strong> Construímos, em dupla, um filtro de água caseiro com areia,
+                        carvão ativado e algodão, e testamos sua eficiência com água suja.</p>
+                      <p><strong>O que aprendi:</strong> Como processos simples de filtragem removem impurezas, e a
+                        importância de testar e ajustar um protótipo.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/natureza/projeto-filtro-agua.pptx" download class="anexo">
+                          <span class="anexo__tipo">PPTX</span>
+                          <span class="anexo__nome">projeto-filtro-agua.pptx</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                        <!-- ===== EDITE AQUI: exemplo de anexo externo (GitHub, Drive, YouTube...) ===== -->
+                        <a href="https://drive.google.com/drive/folders/SEU-ID-AQUI" target="_blank" rel="noopener"
+                          class="anexo">
+                          <span class="anexo__tipo">LINK</span>
+                          <span class="anexo__nome">Vídeo do teste do filtro (Drive)</span>
+                          <span class="anexo__seta" aria-hidden="true">↗</span>
+                        </a>
+                        <!-- ===== FIM EDITE AQUI ===== -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__inner">
+      <p class="rodape__direitos">© 2026 Victor Morsoletto de Oliveira. Todos os direitos reservados.</p>
+      <nav class="rodape__links" aria-label="Links do rodapé">
+        <a href="../index.html">Início</a>
+        <a href="../curriculo.html">Currículo</a>
+        <a href="../contato.html">Contato</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../assets/js/estrelas.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/animacoes.js" defer></script>
+</body>
+
+</html>

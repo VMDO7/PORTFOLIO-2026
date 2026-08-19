@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Página Técnica do portfólio escolar de Victor Morsoletto de Oliveira: Internet das Coisas, Programação de Aplicativos e Desenvolvimento de Sistemas, trimestre a trimestre.">
+<title>Técnico — Victor Morsoletto de Oliveira</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="materias" data-subject="tecnico">
+
+<canvas id="estrelas" aria-hidden="true"></canvas>
+<div class="barra-progresso" aria-hidden="true"></div>
+
+<header class="navbar">
+  <div class="navbar__inner">
+    <a href="../index.html" class="marca">
+      <span class="marca__quadro" aria-hidden="true">VM</span>
+      <span class="marca__textos">
+        <span class="marca__nome">Victor Morsoletto</span>
+        <span class="marca__sub">Portfólio do estudante</span>
+      </span>
+    </a>
+
+    <button class="nav__burguer" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+      <span class="nav__burguer-barra"></span>
+      <span class="nav__burguer-barra"></span>
+      <span class="nav__burguer-barra"></span>
+    </button>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <ul class="nav__lista" id="menu-principal">
+        <li class="nav__item">
+          <a href="../index.html" class="nav__link" data-nav="inicio">Início</a>
+        </li>
+        <li class="nav__item nav__item--dropdown">
+          <a href="../index.html#materias" class="nav__link" data-nav="materias">Matérias</a>
+          <div class="nav__submenu vidro">
+            <ul class="nav__submenu-lista">
+              <li><a href="linguagem.html" class="nav__submenu-item nav__submenu-item--linguagem"><span class="nav__submenu-dot" aria-hidden="true"></span>Linguagens</a></li>
+              <li><a href="humanas.html" class="nav__submenu-item nav__submenu-item--humanas"><span class="nav__submenu-dot" aria-hidden="true"></span>Humanas</a></li>
+              <li><a href="natureza.html" class="nav__submenu-item nav__submenu-item--natureza"><span class="nav__submenu-dot" aria-hidden="true"></span>Natureza</a></li>
+              <li><a href="matematica.html" class="nav__submenu-item nav__submenu-item--matematica"><span class="nav__submenu-dot" aria-hidden="true"></span>Matemática</a></li>
+              <li><a href="tecnico.html" class="nav__submenu-item nav__submenu-item--tecnico"><span class="nav__submenu-dot" aria-hidden="true"></span>Técnico</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav__item"><a href="../curriculo.html" class="nav__link" data-nav="curriculo">Currículo</a></li>
+        <li class="nav__item"><a href="../contato.html" class="nav__link" data-nav="contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <header class="materia-cabecalho container">
+    <span class="sobrancelha reveal">
+      <span class="sobrancelha__ponto" aria-hidden="true"></span>
+      ÁREA DE ESTUDO
+    </span>
+    <h1 class="materia-cabecalho__titulo" data-split>Técnico</h1>
+    <span class="materia-cabecalho__fio" aria-hidden="true"></span>
+    <!-- ===== EDITE AQUI: linha de contexto da matéria ===== -->
+    <p class="materia-cabecalho__linha reveal">
+      Internet das Coisas, Programação de Aplicativos e Desenvolvimento de Sistemas — as três
+      sub-matérias do curso técnico, cada uma com seus três trimestres.
+    </p>
+    <!-- ===== FIM EDITE AQUI ===== -->
+  </header>
+
+  <section class="secao">
+    <div class="container">
+
+      <div class="chips" role="tablist" aria-label="Sub-matérias do curso técnico">
+        <button class="chip is-ativo" type="button" data-grupo="tecnico-sub" data-alvo="sub-iot">Internet das Coisas</button>
+        <button class="chip" type="button" data-grupo="tecnico-sub" data-alvo="sub-apps">Programação de Aplicativos</button>
+        <button class="chip" type="button" data-grupo="tecnico-sub" data-alvo="sub-sistemas">Desenvolvimento de Sistemas</button>
+      </div>
+
+      <!-- ======================================================= -->
+      <!-- SUB-MATÉRIA: INTERNET DAS COISAS                          -->
+      <!-- ======================================================= -->
+      <div class="subgrupo is-ativo" id="sub-iot" data-painel>
+
+        <div class="abas" role="tablist" aria-label="Trimestres — Internet das Coisas">
+          <button class="aba is-ativo" type="button" data-grupo="iot-trimestre" data-alvo="iot-t1">1º Trimestre</button>
+          <button class="aba" type="button" data-grupo="iot-trimestre" data-alvo="iot-t2">2º Trimestre</button>
+          <button class="aba" type="button" data-grupo="iot-trimestre" data-alvo="iot-t3">3º Trimestre</button>
+        </div>
+
+        <!-- ---- IoT · 1º Trimestre ---- -->
+        <div class="painel is-ativo" id="iot-t1" data-painel>
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Fundamentos de Internet das Coisas: sensores, atuadores e comunicação entre dispositivos com Arduino.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Projeto em dupla: sensor de temperatura com Arduino.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Entendi como um sensor físico se comunica com um microcontrolador e gera dados que podem ser lidos em tempo real.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T01</span>
+                <span class="tarefa__titulo">Projeto: Sensor de temperatura com Arduino</span>
+                <span class="tarefa__data mono">19/03/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Em dupla</span>
+                      <span class="tag">Nota: 9,0</span>
+                      <span class="tag">Prof. Diego</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Montar um circuito com Arduino e sensor de temperatura, programando a leitura e exibição dos dados.</p>
+                      <p><strong>Como eu fiz:</strong> Montamos o circuito em protoboard com minha dupla, escrevemos o firmware em Arduino e um script em Python para registrar as leituras no computador.</p>
+                      <p><strong>O que aprendi:</strong> A ler a documentação de um sensor e traduzir isso em código funcional.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/tecnico/codigo-sensor-temperatura.py" download class="anexo">
+                          <span class="anexo__tipo">CÓD</span>
+                          <span class="anexo__nome">codigo-sensor-temperatura.py</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+        </div>
+
+        <!-- ---- IoT · 2º Trimestre ---- -->
+        <div class="painel" id="iot-t2" data-painel>
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Redes sem fio e protocolos de comunicação para IoT, com o microcontrolador ESP32.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Protótipo de estação meteorológica com ESP32, em dupla.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Aprendi a integrar um sensor climático com conexão Wi-Fi para enviar dados a um servidor simples.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T02</span>
+                <span class="tarefa__titulo">Protótipo: Estação meteorológica com ESP32</span>
+                <span class="tarefa__data mono">23/06/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Em dupla</span>
+                      <span class="tag">Nota: 8,7</span>
+                      <span class="tag">Prof. Diego</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Construir um protótipo de estação meteorológica usando ESP32 e um sensor de temperatura e umidade, com conexão Wi-Fi.</p>
+                      <p><strong>Como eu fiz:</strong> Montamos o circuito com o sensor DHT22, configuramos a conexão Wi-Fi do ESP32 e documentamos o circuito com fotos.</p>
+                      <p><strong>O que aprendi:</strong> As diferenças entre Arduino e ESP32, principalmente a conectividade Wi-Fi nativa do ESP32.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/tecnico/circuito-estacao.jpg" download class="anexo">
+                          <span class="anexo__tipo">IMG</span>
+                          <span class="anexo__nome">circuito-estacao.jpg</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+        </div>
+
+        <!-- ---- IoT · 3º Trimestre ---- -->
+        <div class="painel" id="iot-t3" data-painel>
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Automação residencial: como conectar múltiplos dispositivos IoT em um mesmo sistema.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Projeto final: sistema de automação residencial simples, em grupo.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Vi na prática como vários pequenos projetos de IoT se conectam para formar um sistema maior.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T03</span>
+                <span class="tarefa__titulo">Projeto final: Automação residencial</span>
+                <span class="tarefa__data mono">15/10/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Em grupo</span>
+                      <span class="tag">Nota: 9,4</span>
+                      <span class="tag">Prof. Diego</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Desenvolver, em grupo, um pequeno sistema de automação residencial controlando ao menos dois dispositivos remotamente.</p>
+                      <p><strong>Como eu fiz:</strong> Trabalhamos em grupo integrando um relé para controle de iluminação e um sensor de presença, documentando tudo em um repositório no GitHub.</p>
+                      <p><strong>O que aprendi:</strong> A importância de documentar bem um projeto em grupo para que qualquer pessoa da equipe entenda o código.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <!-- ===== EDITE AQUI: exemplo de anexo externo (GitHub, Drive, YouTube...) ===== -->
+                        <a href="https://github.com/seu-usuario/automacao-residencial" target="_blank" rel="noopener" class="anexo">
+                          <span class="anexo__tipo">LINK</span>
+                          <span class="anexo__nome">Repositório no GitHub</span>
+                          <span class="anexo__seta" aria-hidden="true">↗</span>
+                        </a>
+                        <!-- ===== FIM EDITE AQUI ===== -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ======================================================= -->
+      <!-- SUB-MATÉRIA: PROGRAMAÇÃO DE APLICATIVOS                   -->
+      <!-- ======================================================= -->
+      <div class="subgrupo" id="sub-apps" data-painel>
+
+        <div class="abas" role="tablist" aria-label="Trimestres — Programação de Aplicativos">
+          <button class="aba is-ativo" type="button" data-grupo="apps-trimestre" data-alvo="apps-t1">1º Trimestre</button>
+          <button class="aba" type="button" data-grupo="apps-trimestre" data-alvo="apps-t2">2º Trimestre</button>
+          <button class="aba" type="button" data-grupo="apps-trimestre" data-alvo="apps-t3">3º Trimestre</button>
+        </div>
+
+        <!-- ---- Apps · 1º Trimestre ---- -->
+        <div class="painel is-ativo" id="apps-t1" data-painel>
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Fundamentos de desenvolvimento mobile com Kotlin e componentes básicos de interface.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">App de lista de tarefas, individual.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Aprendi a estruturar as telas de um aplicativo e a lidar com eventos de clique.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T01</span>
+                <span class="tarefa__titulo">App de lista de tarefas em Kotlin</span>
+                <span class="tarefa__data mono">20/03/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Individual</span>
+                      <span class="tag">Nota: 8,8</span>
+                      <span class="tag">Profa. Renata</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Desenvolver um aplicativo simples de lista de tarefas, com opção de adicionar e marcar itens como concluídos.</p>
+                      <p><strong>Como eu fiz:</strong> Criei o projeto no Android Studio, montei a interface com uma lista e um campo de texto, e implementei a lógica de adicionar e concluir tarefas em Kotlin.</p>
+                      <p><strong>O que aprendi:</strong> Como funciona o ciclo de vida básico de uma tela (Activity) em um app Android.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/tecnico/app-lista-tarefas.jpg" download class="anexo">
+                          <span class="anexo__tipo">IMG</span>
+                          <span class="anexo__nome">app-lista-tarefas.jpg</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                        <!-- ===== EDITE AQUI: exemplo de anexo externo (GitHub, Drive, YouTube...) ===== -->
+                        <a href="https://github.com/seu-usuario/app-lista-tarefas" target="_blank" rel="noopener" class="anexo">
+                          <span class="anexo__tipo">LINK</span>
+                          <span class="anexo__nome">Repositório no GitHub</span>
+                          <span class="anexo__seta" aria-hidden="true">↗</span>
+                        </a>
+                        <!-- ===== FIM EDITE AQUI ===== -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+        </div>
+
+        <!-- ---- Apps · 2º Trimestre ---- -->
+        <div class="painel" id="apps-t2" data-painel>
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Prototipagem de interfaces (UI/UX) antes de programar, usando o Figma.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Protótipo de app no Figma: cardápio digital, em dupla.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Entendi a importância de planejar a interface antes de escrever qualquer código.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T02</span>
+                <span class="tarefa__titulo">Protótipo de app no Figma: Cardápio digital</span>
+                <span class="tarefa__data mono">26/06/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Em dupla</span>
+                      <span class="tag">Nota: 9,1</span>
+                      <span class="tag">Profa. Renata</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Criar, em dupla, o protótipo navegável de um aplicativo de cardápio digital para um pequeno restaurante.</p>
+                      <p><strong>Como eu fiz:</strong> Desenhamos as telas principais no Figma (cardápio, carrinho e pedido) e conectamos os botões para simular a navegação.</p>
+                      <p><strong>O que aprendi:</strong> A pensar na experiência do usuário antes de partir para a programação.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <!-- ===== EDITE AQUI: exemplo de anexo externo (GitHub, Drive, YouTube...) ===== -->
+                        <a href="https://www.figma.com/file/SEU-ID-AQUI" target="_blank" rel="noopener" class="anexo">
+                          <span class="anexo__tipo">LINK</span>
+                          <span class="anexo__nome">Protótipo no Figma</span>
+                          <span class="anexo__seta" aria-hidden="true">↗</span>
+                        </a>
+                        <!-- ===== FIM EDITE AQUI ===== -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+        </div>
+
+        <!-- ---- Apps · 3º Trimestre ---- -->
+        <div class="painel" id="apps-t3" data-painel>
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Persistência de dados local em aplicativos, para salvar informações do usuário.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Projeto final individual: app de controle financeiro pessoal.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Consegui construir um aplicativo mais completo, unindo interface, lógica e armazenamento de dados.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T03</span>
+                <span class="tarefa__titulo">App de controle financeiro pessoal</span>
+                <span class="tarefa__data mono">16/10/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Individual</span>
+                      <span class="tag">Nota: 9,3</span>
+                      <span class="tag">Profa. Renata</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Desenvolver, como projeto final, um aplicativo que permita registrar receitas e despesas e visualizar um resumo do saldo.</p>
+                      <p><strong>Como eu fiz:</strong> Implementei as telas de cadastro de transações e um resumo com o saldo total, salvando os dados localmente no dispositivo.</p>
+                      <p><strong>O que aprendi:</strong> Como armazenar dados localmente em um app e organizar o código em telas separadas.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/tecnico/relatorio-app-financeiro.pdf" download class="anexo">
+                          <span class="anexo__tipo">PDF</span>
+                          <span class="anexo__nome">relatorio-app-financeiro.pdf</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                        <!-- ===== EDITE AQUI: exemplo de anexo externo (GitHub, Drive, YouTube...) ===== -->
+                        <a href="https://github.com/seu-usuario/app-financeiro" target="_blank" rel="noopener" class="anexo">
+                          <span class="anexo__tipo">LINK</span>
+                          <span class="anexo__nome">Repositório no GitHub</span>
+                          <span class="anexo__seta" aria-hidden="true">↗</span>
+                        </a>
+                        <!-- ===== FIM EDITE AQUI ===== -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ======================================================= -->
+      <!-- SUB-MATÉRIA: DESENVOLVIMENTO DE SISTEMAS                  -->
+      <!-- ======================================================= -->
+      <div class="subgrupo" id="sub-sistemas" data-painel>
+
+        <div class="abas" role="tablist" aria-label="Trimestres — Desenvolvimento de Sistemas">
+          <button class="aba is-ativo" type="button" data-grupo="sistemas-trimestre" data-alvo="sis-t1">1º Trimestre</button>
+          <button class="aba" type="button" data-grupo="sistemas-trimestre" data-alvo="sis-t2">2º Trimestre</button>
+          <button class="aba" type="button" data-grupo="sistemas-trimestre" data-alvo="sis-t3">3º Trimestre</button>
+        </div>
+
+        <!-- ---- Sistemas · 1º Trimestre ---- -->
+        <div class="painel is-ativo" id="sis-t1" data-painel>
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Modelagem de banco de dados relacional, com diagramas entidade-relacionamento (DER).</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Modelagem do banco de dados de um sistema de biblioteca, em dupla.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Aprendi a planejar as tabelas de um sistema antes de escrever qualquer código.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T01</span>
+                <span class="tarefa__titulo">Modelagem de banco de dados: Sistema de biblioteca</span>
+                <span class="tarefa__data mono">21/03/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Em dupla</span>
+                      <span class="tag">Nota: 9,0</span>
+                      <span class="tag">Prof. Henrique</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Modelar o banco de dados de um sistema de biblioteca escolar, incluindo livros, alunos e empréstimos.</p>
+                      <p><strong>Como eu fiz:</strong> Desenhamos o DER com minha dupla identificando entidades e relacionamentos, e depois escrevemos o script SQL de criação das tabelas.</p>
+                      <p><strong>O que aprendi:</strong> Como transformar um diagrama entidade-relacionamento em tabelas SQL de verdade.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/tecnico/der-biblioteca.jpg" download class="anexo">
+                          <span class="anexo__tipo">IMG</span>
+                          <span class="anexo__nome">der-biblioteca.jpg</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                        <a href="../assets/arquivos/tecnico/script-criacao-tabelas.sql" download class="anexo">
+                          <span class="anexo__tipo">CÓD</span>
+                          <span class="anexo__nome">script-criacao-tabelas.sql</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+        </div>
+
+        <!-- ---- Sistemas · 2º Trimestre ---- -->
+        <div class="painel" id="sis-t2" data-painel>
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Desenvolvimento web básico com HTML, CSS e JavaScript para sistemas de cadastro.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Sistema web de cadastro de alunos, em dupla.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Entendi como conectar uma interface web a uma lógica de cadastro, validação e listagem de dados.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T02</span>
+                <span class="tarefa__titulo">Sistema web de cadastro de alunos</span>
+                <span class="tarefa__data mono">25/06/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Em dupla</span>
+                      <span class="tag">Nota: 8,9</span>
+                      <span class="tag">Prof. Henrique</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Construir um sistema web simples para cadastrar e listar alunos, com validação básica dos campos do formulário.</p>
+                      <p><strong>Como eu fiz:</strong> Desenvolvemos o formulário em HTML, estilizamos com CSS e implementamos a validação e a listagem dinâmica com JavaScript.</p>
+                      <p><strong>O que aprendi:</strong> A manipular o DOM com JavaScript para atualizar a lista de alunos sem recarregar a página.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <!-- ===== EDITE AQUI: exemplo de anexo externo (GitHub, Drive, YouTube...) ===== -->
+                        <a href="https://github.com/seu-usuario/cadastro-alunos" target="_blank" rel="noopener" class="anexo">
+                          <span class="anexo__tipo">LINK</span>
+                          <span class="anexo__nome">Repositório no GitHub</span>
+                          <span class="anexo__seta" aria-hidden="true">↗</span>
+                        </a>
+                        <!-- ===== FIM EDITE AQUI ===== -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- ===== FIM EDITE AQUI ===== -->
+          </div>
+        </div>
+
+        <!-- ---- Sistemas · 3º Trimestre ---- -->
+        <div class="painel" id="sis-t3" data-painel>
+          <div class="resumo-grid" data-stagger>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que estudei</h3>
+              <p class="resumo-card__texto">Levantamento de requisitos e planejamento de um sistema completo para o projeto integrador.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
+              <p class="resumo-card__texto">Projeto integrador em grupo: sistema de gestão para pequena empresa.</p>
+            </div>
+            <div class="resumo-card vidro reveal">
+              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
+              <p class="resumo-card__texto">Vivenciei, em grupo, todas as etapas de um projeto de sistema: requisitos, modelagem, desenvolvimento e apresentação.</p>
+            </div>
+          </div>
+
+          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
+          <div class="tarefas-lista">
+            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
+            <article class="tarefa vidro">
+              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
+                <span class="tarefa__codigo">T03</span>
+                <span class="tarefa__titulo">Projeto integrador: Sistema de gestão para pequena empresa</span>
+                <span class="tarefa__data mono">20/10/2026</span>
+                <span class="tarefa__seta" aria-hidden="true"></span>
+              </button>
+              <div class="tarefa__corpo-wrapper">
+                <div class="tarefa__corpo-interno">
+                  <div class="tarefa__corpo">
+                    <div class="tags">
+                      <span class="tag">Em grupo</span>
+                      <span class="tag">Nota: 9,5</span>
+                      <span class="tag">Prof. Henrique</span>
+                    </div>
+                    <div class="tarefa__descricao">
+                      <p><strong>O que o professor pediu:</strong> Desenvolver, em grupo, um sistema completo de gestão (cadastro, estoque e vendas) para uma pequena empresa fictícia, como projeto integrador do curso técnico.</p>
+                      <p><strong>Como eu fiz:</strong> Dividimos o sistema em módulos entre os integrantes do grupo; fiquei responsável pelo módulo de cadastro e pela documentação final do projeto.</p>
+                      <p><strong>O que aprendi:</strong> Como organizar um projeto grande em módulos e a importância de documentar decisões técnicas para o grupo todo.</p>
+                    </div>
+                    <div class="anexos">
+                      <span class="anexos__rotulo mono">Anexos</span>
+                      <div class="anexos__lista">
+                        <a href="../assets/arquivos/tecnico/documentacao-projeto-integrador.pdf" download class="anexo">
+                          <span class="anexo__tipo">PDF</span>
+                          <span class="anexo__nome">documentacao-projeto-integrador.pdf</span>
+                          <span class="anexo__seta" aria-hidden="true">↓</span>
+                        </a>
+                        <!-- ===== EDITE AQUI: exemplo de anexo externo (GitHub, Drive, YouTube...) ===== -->
+                        <a href="https://drive.google.com/drive/folders/SEU-ID-AQUI" target="_blank" rel="noopener" class="anexo">
+                          <span class="anexo__tipo">LINK</span>
+                          <span class="anexo__nome">Slides da apresentação (Drive)</span>
+                          <span class="anexo__seta" aria-hidden="true">↗</span>
+                        </a>
+                        <!-- ===== FIM EDITE AQUI ===== -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="container rodape__inner">
+    <p class="rodape__direitos">© 2026 Victor Morsoletto de Oliveira. Todos os direitos reservados.</p>
+    <nav class="rodape__links" aria-label="Links do rodapé">
+      <a href="../index.html">Início</a>
+      <a href="../curriculo.html">Currículo</a>
+      <a href="../contato.html">Contato</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../assets/js/estrelas.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/animacoes.js" defer></script>
+</body>
+</html>
