@@ -3122,3 +3122,35 @@ html::after {
   .jogo__cabecalho { align-items: flex-start; }
   .topo { width: 44px; height: 44px; }
 }
+
+/* ---------- tarefa PULSO (Técnico, 3º trimestre) ---------- */
+.pulso__lema {
+  font-family: "Archivo Black", "Arial Black", sans-serif;
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--accent-texto);
+}
+.pulso__passos {
+  margin: 0 0 1em;
+  padding: 0;
+  list-style: none;
+  counter-reset: passo;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.pulso__passos li {
+  counter-increment: passo;
+  position: relative;
+  padding: 12px 0 12px 3em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.pulso__passos li::before {
+  content: counter(passo, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 15px;
+  font-family: var(--fonte-mono);
+  font-size: 0.8rem;
+  color: var(--accent-texto);
+}
