@@ -18,16 +18,65 @@
 
 <body data-page="inicio">
 
+  <!-- ================= INTRO (só na primeira visita; clique para pular) ================= -->
+  <div class="intro" id="intro" role="button" tabindex="0" aria-label="Vídeo de introdução. Clique para pular.">
+    <video class="intro__video" src="assets/video/intro.mp4" playsinline preload="auto"></video>
+    <span class="intro__dica mono" aria-hidden="true">Clique para pular</span>
+  </div>
+  <script>
+    (function () {
+      var intro = document.getElementById("intro");
+      var video = intro.querySelector("video");
+      var CHAVE = "introVista";
+      var jaViu = false;
+      try { jaViu = localStorage.getItem(CHAVE) === "1"; } catch (e) {}
+      // index.html?intro força a intro de novo (útil para testar)
+      if (/[?&]intro\b/.test(location.search)) jaViu = false;
+
+      // já viu antes (ou o usuário prefere menos movimento): vai direto pro portfólio
+      if (jaViu || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        intro.remove();
+        return;
+      }
+
+      document.documentElement.classList.add("intro-ativa");
+      var encerrado = false;
+
+      function encerrar() {
+        if (encerrado) return;
+        encerrado = true;
+        try { localStorage.setItem(CHAVE, "1"); } catch (e) {}
+        intro.classList.add("intro--saindo");
+        document.documentElement.classList.remove("intro-ativa");
+        video.pause();
+        setTimeout(function () { intro.remove(); }, 700);
+      }
+
+      intro.addEventListener("click", encerrar);
+      intro.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " " || e.key === "Escape") { e.preventDefault(); encerrar(); }
+      });
+      video.addEventListener("ended", encerrar);
+      video.addEventListener("error", encerrar);
+
+      // tenta tocar com som; se o navegador bloquear, toca sem som
+      video.play().catch(function () {
+        video.muted = true;
+        video.play().catch(encerrar);
+      });
+      intro.focus();
+    })();
+  </script>
+
   <canvas id="estrelas" aria-hidden="true"></canvas>
   <div class="barra-progresso" aria-hidden="true"></div>
 
   <header class="navbar">
     <div class="navbar__inner">
       <a href="index.html" class="marca">
-        <span class="marca__quadro" aria-hidden="true">VM</span>
+        <img src="assets/img/logo.png" alt="" class="marca__logo" aria-hidden="true">
         <span class="marca__textos">
-          <span class="marca__nome">Victor Morsoletto</span>
-          <span class="marca__sub">Portfólio do estudante</span>
+          <span class="marca__nome">Victor <span class="marca__nome-destaque">Morsoletto</span></span>
         </span>
       </a>
 
@@ -68,154 +117,90 @@
   </header>
 
   <main>
-    <br>
     <!-- ================= HERO ================= -->
-    <section class="hero container">
-      <div class="hero__spotlight" aria-hidden="true"></div>
-
-      <div class="hero__conteudo" data-stagger>
-        <span class="sobrancelha reveal">
-          <span class="sobrancelha__ponto" aria-hidden="true"></span>
-          PORTFÓLIO · 2026
-        </span>
-
-        <h1 class="hero__nome">
-          <span class="hero__nome-linha" data-split>Victor</span>
-          <span class="hero__nome-linha hero__nome-linha--destaque" data-split>Morsoletto</span>
+    <section class="capa-palco">
+      <div class="capa">
+        <!-- fundo: colagens + textos pequenos (assets/img/capa-fundo.png); textos grandes em código -->
+        <img src="assets/img/capa-fundo.png" width="1920" height="1080" class="capa__fundo" alt="">
+        <h1 class="capa__titulo">
+          <span class="capa__palavra capa__portfolio">PORTFOLIO</span>
+          <span class="capa__palavra capa__systems">SYSTEMS</span>
+          <span class="capa__developer">developer</span>
+          <span class="capa__palavra capa__victor">VICTOR</span>
         </h1>
-
-        <p class="hero__funcao">
-          <span class="hero__funcao-texto"></span><span class="hero__cursor" aria-hidden="true"></span>
-        </p>
-
-        <!-- ===== EDITE AQUI: parágrafo de apresentação do hero ===== -->
-        <p class="hero__paragrafo reveal">
-          Estudante do 3º ano do Ensino Médio Técnico em Florianópolis, dividindo o tempo entre o
-          vestibular para Engenharia Civil e o curso técnico em Desenvolvimento de Sistemas. Este
-          espaço reúne, matéria a matéria e trimestre a trimestre, o que venho estudando, produzindo
-          e aprendendo ao longo do ano.
-        </p>
-        <!-- ===== FIM EDITE AQUI ===== -->
-
-        <div class="hero__botoes reveal">
-          <a href="#materias" class="btn btn--solido magnetico">Ver matérias</a>
-          <a href="curriculo.html" class="btn btn--vazado">Ver currículo</a>
-        </div>
-
-        <div class="hero__scroll" aria-hidden="true"></div>
       </div>
-
-      <div class="hero__foto-col reveal" data-delay="200">
-        <div class="hero__foto-halo" aria-hidden="true"></div>
-        <div class="hero__foto-moldura">
-          <!-- ===== EDITE AQUI: troque assets/img/foto.jpg pela sua foto (mantenha proporção 4:5) ===== -->
-          <img src="assets/img/Foto-minha.jpeg" alt="Foto de Victor Morsoletto de Oliveira" class="hero__foto">
-          <div class="hero__foto-gradiente" aria-hidden="true"></div>
-          <p class="hero__foto-legenda">
-            Florianópolis · SC<br>
-            <strong>Victor Morsoletto de Oliveira</strong>
-          </p>
-        </div>
-      </div>
+      <p class="visualmente-oculto">Victor Morsoletto de Oliveira, 11.03.2009. “Tudo posso naquele que me fortalece.”</p>
     </section>
+
+    <!-- divisória entre a capa e o Sobre mim -->
+    <div class="divisoria" aria-hidden="true">
+      <span class="divisoria__linha"></span>
+      <img src="assets/img/logo.png" alt="" class="divisoria__logo">
+      <span class="divisoria__linha"></span>
+    </div>
 
     <!-- ================= SOBRE MIM ================= -->
-    <section class="secao" id="sobre">
-      <div class="container">
-        <div class="secao__cabecalho">
-          <span class="sobrancelha reveal">
-            <span class="sobrancelha__ponto" aria-hidden="true"></span>
-            QUEM SOU EU
-          </span>
-          <h2 class="secao__titulo" data-split>Sobre mim</h2>
-        </div>
-
-        <div class="sobre">
-          <div class="sobre__historia reveal" data-delay="80">
-            <!-- ===== EDITE AQUI: história pessoal, em 3 parágrafos ===== -->
-            <p>
-              Sou carioca, nascido em 11 de março de 2009, em meio às belezas e desafios da cidade maravilhosa, o Rio de
-              Janeiro. Desde cedo, o basquete se tornou minha paixão, uma fonte de alegria e disciplina que me acompanha
-              em cada lance. Além das quadras, dedico parte do meu tempo à academia, buscando manter corpo e mente
-              saudáveis, explorando os limites do meu potencial físico. Acredito na importância de cuidar do meu
-              bem-estar para enfrentar os desafios da vida com vigor e determinação. Muitos dizem que sou bonito, mas a
-              verdadeira beleza para mim reside na força da minha família e nas bênçãos que recebemos. Minha mãe
-              enfrentou uma batalha contra o câncer, uma jornada difícil que nos uniu ainda mais como família. Com fé,
-              amor e determinação, ela superou a doença, e hoje estamos todos bem, gratos pela vida e pelas lições
-              aprendidas. Além disso, sou cristão, e minha fé é o alicerce que me sustenta em todos os momentos. Tenho
-              pai, mãe e um irmão, pilares essenciais que me apoiam e me inspiram a ser uma pessoa melhor a cada dia.
-              Unidos pelo amor e pela fé, seguimos juntos, enfrentando os desafios e celebrando as bênçãos da vida.
-            </p>
-            <!-- ===== FIM EDITE AQUI ===== -->
-          </div>
-
-          <div class="sobre__fatos vidro reveal" data-delay="180" data-parallax="0.06">
-            <div class="fatos__linha">
-              <span class="fatos__rotulo mono">Nome</span>
-              <span class="fatos__valor">Victor Morsoletto de Oliveira</span>
-            </div>
-            <div class="fatos__linha">
-              <span class="fatos__rotulo mono">Turma</span>
-              <span class="fatos__valor">3º ano · Turma 3A</span>
-            </div>
-            <div class="fatos__linha">
-              <span class="fatos__rotulo mono">Cidade</span>
-              <span class="fatos__valor">Florianópolis · SC</span>
-            </div>
-            <div class="fatos__linha">
-              <span class="fatos__rotulo mono">Objetivo</span>
-              <span class="fatos__valor">Ciencia da Computação</span>
-            </div>
-            <div class="fatos__linha">
-              <span class="fatos__rotulo mono">Interesses</span>
-              <span class="fatos__valor">Violão · Academia · Piano · Coding</span>
-            </div>
-          </div>
-        </div>
-      </div>
+    <section class="sobre-capa" id="sobre">
+      <!-- fundo: "SOBRE MIM", "Moesoletto" e o pôster (assets/img/sobre-fundo.png); o texto é código -->
+      <img src="assets/img/sobre-fundo.png" width="1920" height="1080" class="sobre-capa__fundo" loading="lazy" alt="">
+      <h2 class="visualmente-oculto">Sobre mim</h2>
+      <!-- ===== EDITE AQUI: texto do Sobre mim ===== -->
+      <p class="sobre-capa__texto">
+        Sou carioca, nascido em 11 de março de 2009, em meio às belezas e desafios da cidade maravilhosa, o Rio de Janeiro. Desde cedo, o basquete se tornou minha paixão, uma fonte de alegria e disciplina que me acompanha em cada lance. Além das quadras, dedico parte do meu tempo à academia, buscando manter corpo e mente saudáveis, explorando os limites do meu potencial físico. Acredito na importância de cuidar do meu bem-estar para enfrentar os desafios da vida com vigor e determinação. Muitos dizem que sou bonito, mas a verdadeira beleza para mim reside na força da minha família e nas bênçãos que recebemos. Minha mãe enfrentou uma batalha contra o câncer, uma jornada difícil que nos uniu ainda mais como família. Com fé, amor e determinação, ela superou a doença, e hoje estamos todos bem, gratos pela vida e pelas lições aprendidas. Além disso, sou cristão, e minha fé é o alicerce que me sustenta em todos os momentos. Tenho pai, mãe e um irmão, pilares essenciais que me apoiam e me inspiram a ser uma pessoa melhor a cada dia. Unidos pelo amor e pela fé, seguimos juntos, enfrentando os desafios e celebrando as bênçãos da vida.
+      </p>
+      <!-- ===== FIM EDITE AQUI ===== -->
     </section>
 
+    <!-- faixa de cartazes com texto correndo -->
+    <div class="faixa-cartazes" aria-hidden="true">
+      <div class="faixa-cartazes__trilho">
+        <span>VICTOR MORSOLETTO ✦ PORTFOLIO 2026 ✦ SYSTEMS DEVELOPER ✦ TUDO POSSO ✦ </span><span>VICTOR MORSOLETTO ✦ PORTFOLIO 2026 ✦ SYSTEMS DEVELOPER ✦ TUDO POSSO ✦ </span>
+      </div>
+    </div>
+
     <!-- ================= MATÉRIAS ================= -->
-    <section class="secao" id="materias">
-      <div class="container">
-        <div class="secao__cabecalho">
-          <span class="sobrancelha reveal">
-            <span class="sobrancelha__ponto" aria-hidden="true"></span>
-            ÁREAS DE ESTUDO
-          </span>
-          <h2 class="secao__titulo" data-split>Matérias</h2>
+    <section class="materias-capa" id="materias">
+      <!-- arte: cavalos + data e assinatura (assets/img/materias-cavalos.png); o título é código -->
+      <div class="materias-capa__arte">
+        <img src="assets/img/materias-cavalos.png" width="1920" height="1080" class="materias-capa__fundo" loading="lazy" alt="">
+        <div class="materias-capa__cabecalho">
+          <span class="materias-capa__sobre">Áreas de estudo · 2026</span>
+          <h2 class="materias-capa__titulo">MATÉRIAS</h2>
+          <span class="materias-capa__script">cinco caminhos</span>
         </div>
+      </div>
+      <div class="materias-capa__conteudo">
 
         <div class="materias-grid" data-stagger>
-          <a href="materias/linguagem.html" class="materia-card vidro reveal">
+          <a href="materias/linguagem.html" class="materia-card reveal">
             <h3 class="materia-card__titulo">Linguagens</h3>
             <p class="materia-card__desc">Português, Literatura, Inglês, Artes e Educação Física.</p>
             <span class="materia-card__abrir">Abrir <span class="materia-card__abrir-seta"
                 aria-hidden="true">→</span></span>
           </a>
 
-          <a href="materias/humanas.html" class="materia-card vidro reveal">
+          <a href="materias/humanas.html" class="materia-card reveal">
             <h3 class="materia-card__titulo">Humanas</h3>
             <p class="materia-card__desc">História, Geografia, Filosofia e Sociologia.</p>
             <span class="materia-card__abrir">Abrir <span class="materia-card__abrir-seta"
                 aria-hidden="true">→</span></span>
           </a>
 
-          <a href="materias/natureza.html" class="materia-card vidro reveal">
+          <a href="materias/natureza.html" class="materia-card reveal">
             <h3 class="materia-card__titulo">Natureza</h3>
             <p class="materia-card__desc">Biologia, Física e Química.</p>
             <span class="materia-card__abrir">Abrir <span class="materia-card__abrir-seta"
                 aria-hidden="true">→</span></span>
           </a>
 
-          <a href="materias/matematica.html" class="materia-card vidro reveal">
+          <a href="materias/matematica.html" class="materia-card reveal">
             <h3 class="materia-card__titulo">Matemática</h3>
             <p class="materia-card__desc">Álgebra, geometria, estatística e preparação para o Enem.</p>
             <span class="materia-card__abrir">Abrir <span class="materia-card__abrir-seta"
                 aria-hidden="true">→</span></span>
           </a>
 
-          <a href="materias/tecnico.html" class="materia-card vidro reveal">
+          <a href="materias/tecnico.html" class="materia-card reveal">
             <h3 class="materia-card__titulo">Técnico</h3>
             <p class="materia-card__desc">Internet das Coisas, Programação de Aplicativos e Desenvolvimento de Sistemas.
             </p>
@@ -227,7 +212,50 @@
     </section>
 
     <!-- ================= ATALHOS ================= -->
-    <section class="secao">
+    <!-- ================= MURAL (colagem de referências) ================= -->
+    <section class="mural" id="mural">
+      <div class="mural__cabecalho">
+        <span class="mural__sobre">Referências · estilo</span>
+        <h2 class="mural__titulo">Mural</h2>
+        <span class="mural__script">o que me inspira</span>
+      </div>
+      <div class="mural__parede">
+        <figure class="mural__peca mural__peca--kd"><img src="assets/img/rua/kd.jpg" alt="Colagem em preto e branco de um jogador de basquete" loading="lazy"></figure>
+        <figure class="mural__peca mural__peca--art"><img src="assets/img/rua/art-is-different.jpg" alt="Tipografia vermelha: Art is different" loading="lazy"></figure>
+        <figure class="mural__peca mural__peca--cartazes"><img src="assets/img/rua/cartazes-rasgados.jpg" alt="Cartazes rasgados colados em uma parede" loading="lazy"></figure>
+        <blockquote class="mural__frase">Tudo posso naquele que me fortalece</blockquote>
+        <figure class="mural__peca mural__peca--eu"><img src="assets/img/Foto-minha.jpeg" alt="Foto de Victor Morsoletto de Oliveira" loading="lazy"><figcaption>eu, 2026</figcaption></figure>
+        <figure class="mural__peca mural__peca--lata"><img src="assets/img/rua/lata.jpg" alt="Lata amassada em preto e branco" loading="lazy"></figure>
+        <figure class="mural__peca mural__peca--shine"><img src="assets/img/rua/shine.jpg" alt="Colagem de basquete com a palavra Shine" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- ================= JOGO: LANCE LIVRE ================= -->
+    <section class="jogo" id="jogo" data-jogo>
+      <div class="jogo__cabecalho">
+        <div>
+          <span class="jogo__sobre">Intervalo · minijogo</span>
+          <h2 class="jogo__titulo">LANCE LIVRE</h2>
+          <span class="jogo__script">arrasta, mira e arremessa</span>
+        </div>
+        <div class="jogo__placar" aria-live="polite">
+          <div class="jogo__numero"><strong data-jogo-pontos>0</strong><span>Pontos</span></div>
+          <div class="jogo__numero"><strong data-jogo-tempo>45</strong><span>Segundos</span></div>
+          <div class="jogo__numero"><strong data-jogo-recorde>0</strong><span>Recorde</span></div>
+          <div class="jogo__numero"><strong data-jogo-sequencia>0</strong><span>Sequência</span></div>
+        </div>
+      </div>
+      <div class="jogo__quadra">
+        <canvas aria-label="Quadra de basquete: arraste a bola para trás e solte para arremessar"></canvas>
+        <div class="jogo__tela" data-jogo-tela>
+          <p class="jogo__tela-titulo" data-jogo-tela-titulo>45 segundos</p>
+          <p class="jogo__tela-texto" data-jogo-tela-texto>Puxe a bola para trás, mire e solte. Cesta limpa vale 3, tocando no aro vale 2. A cesta acelera a cada ponto.</p>
+          <button class="jogo__botao" type="button" data-jogo-iniciar>Começar</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao atalhos-rua">
       <div class="container">
         <div class="atalhos-grid" data-stagger>
           <a href="curriculo.html" class="atalho-card vidro reveal">
@@ -250,6 +278,7 @@
   </main>
 
   <footer class="rodape">
+    <div class="rodape__marca" aria-hidden="true">VICTOR<span>Morsoletto</span></div>
     <div class="container rodape__inner">
       <p class="rodape__direitos">© 2026 Victor Morsoletto de Oliveira. Todos os direitos reservados.</p>
       <nav class="rodape__links" aria-label="Links do rodapé">
@@ -263,6 +292,8 @@
   <script src="assets/js/estrelas.js" defer></script>
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/animacoes.js" defer></script>
+  <script src="assets/js/jogo.js" defer></script>
+  <script src="assets/js/extras.js" defer></script>
 </body>
 
 </html>

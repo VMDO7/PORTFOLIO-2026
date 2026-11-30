@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body data-page="contato">
+<body class="tema-rua" data-page="contato">
 
 <canvas id="estrelas" aria-hidden="true"></canvas>
 <div class="barra-progresso" aria-hidden="true"></div>
@@ -19,10 +19,9 @@
 <header class="navbar">
   <div class="navbar__inner">
     <a href="index.html" class="marca">
-      <span class="marca__quadro" aria-hidden="true">VM</span>
+      <img src="assets/img/logo.png" alt="" class="marca__logo" aria-hidden="true">
       <span class="marca__textos">
-        <span class="marca__nome">Victor Morsoletto</span>
-        <span class="marca__sub">Portfólio do estudante</span>
+        <span class="marca__nome">Victor <span class="marca__nome-destaque">Morsoletto</span></span>
       </span>
     </a>
 
@@ -58,37 +57,42 @@
 
 <main>
 
-  <header class="materia-cabecalho container">
-    <span class="sobrancelha reveal">
-      <span class="sobrancelha__ponto" aria-hidden="true"></span>
-      FALE COMIGO
-    </span>
-    <h1 class="materia-cabecalho__titulo" data-split>Contato</h1>
-    <span class="materia-cabecalho__fio" aria-hidden="true"></span>
-    <!-- ===== EDITE AQUI: linha de contexto do contato ===== -->
-    <p class="materia-cabecalho__linha reveal">
-      Quer falar sobre estudos, projetos do curso técnico ou só trocar uma ideia? Escolha o canal
-      que preferir ou use o formulário abaixo.
-    </p>
-    <!-- ===== FIM EDITE AQUI ===== -->
-  </header>
+    <!-- cena de abertura: imagem + textos em código (mesmo estilo da Início) -->
+    <header class="cena-materia cena-materia--cartaz">
+      <img src="assets/img/rua/stop.jpg" class="cena-materia__fundo" alt="">
+      <figure class="cena-materia__cartaz"><img src="assets/img/rua/stop.jpg" alt="" loading="eager"></figure>
+      <div class="cena-materia__texto">
+        <span class="cena-materia__sobre">Fale comigo</span>
+        <h1 class="cena-materia__titulo">Contato</h1>
+        <span class="cena-materia__script">vamos conversar</span>
+        <!-- ===== EDITE AQUI: linha de contexto ===== -->
+        <p class="cena-materia__linha">Quer falar sobre estudos, projetos do curso técnico ou só trocar uma ideia? Escolha o canal que preferir ou use o formulário abaixo.</p>
+        <!-- ===== FIM EDITE AQUI ===== -->
+      </div>
+    </header>
+
+    <div class="divisoria" aria-hidden="true">
+      <span class="divisoria__linha"></span>
+      <img src="assets/img/logo.png" alt="" class="divisoria__logo">
+      <span class="divisoria__linha"></span>
+    </div>
 
   <section class="secao">
     <div class="container">
 
       <!-- ===== EDITE AQUI: dados de contato ===== -->
       <div class="contato-grid" data-stagger>
-        <a href="mailto:victor.morsoletto@email.com" class="contato-card vidro reveal">
+        <a href="mailto:victor.mors.oliver@gmail.com" class="contato-card vidro reveal">
           <span class="contato-card__rotulo mono">E-mail</span>
           <span class="contato-card__valor">victor.mors.oliver@gmail.com</span>
         </a>
 
-        <a href="https://wa.me/5548999999999" target="_blank" rel="noopener" class="contato-card vidro reveal">
+        <a href="https://wa.me/5548996653984" target="_blank" rel="noopener" class="contato-card vidro reveal">
           <span class="contato-card__rotulo mono">WhatsApp</span>
           <span class="contato-card__valor">+55 48 996653984</span>
         </a>
 
-        <a href="https://instagram.com/seu-usuario" target="_blank" rel="noopener" class="contato-card vidro reveal">
+        <a href="https://instagram.com/victor_morsoletto" target="_blank" rel="noopener" class="contato-card vidro reveal">
           <span class="contato-card__rotulo mono">Instagram</span>
           <span class="contato-card__valor">@victor_morsoletto</span>
         </a>
@@ -146,6 +150,7 @@
 </main>
 
 <footer class="rodape">
+    <div class="rodape__marca" aria-hidden="true">VICTOR<span>Morsoletto</span></div>
   <div class="container rodape__inner">
     <p class="rodape__direitos">© 2026 Victor Morsoletto de Oliveira. Todos os direitos reservados.</p>
     <nav class="rodape__links" aria-label="Links do rodapé">
@@ -161,7 +166,7 @@
 <script src="assets/js/animacoes.js" defer></script>
 <script>
   // ===== EDITE AQUI: troque pelo seu e-mail real =====
-  const MEU_EMAIL = "victor.morsoletto@email.com";
+  const MEU_EMAIL = "victor.mors.oliver@gmail.com";
 
   document.addEventListener("DOMContentLoaded", () => {
     const formulario = document.getElementById("formulario-contato");
@@ -192,5 +197,6 @@
     });
   });
 </script>
+  <script src="assets/js/extras.js" defer></script>
 </body>
 </html>

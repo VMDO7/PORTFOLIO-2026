@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 
-<body data-page="materias" data-subject="matematica">
+<body class="tema-rua" data-page="materias" data-subject="matematica">
 
   <canvas id="estrelas" aria-hidden="true"></canvas>
   <div class="barra-progresso" aria-hidden="true"></div>
@@ -24,10 +24,9 @@
   <header class="navbar">
     <div class="navbar__inner">
       <a href="../index.html" class="marca">
-        <span class="marca__quadro" aria-hidden="true">VM</span>
+        <img src="../assets/img/logo.png" alt="" class="marca__logo" aria-hidden="true">
         <span class="marca__textos">
-          <span class="marca__nome">Victor Morsoletto</span>
-          <span class="marca__sub">Portfólio do estudante</span>
+          <span class="marca__nome">Victor <span class="marca__nome-destaque">Morsoletto</span></span>
         </span>
       </a>
 
@@ -69,20 +68,24 @@
 
   <main>
 
-    <header class="materia-cabecalho container">
-      <span class="sobrancelha reveal">
-        <span class="sobrancelha__ponto" aria-hidden="true"></span>
-        ÁREA DE ESTUDO
-      </span>
-      <h1 class="materia-cabecalho__titulo" data-split>Matemática</h1>
-      <span class="materia-cabecalho__fio" aria-hidden="true"></span>
-      <!-- ===== EDITE AQUI: linha de contexto da matéria ===== -->
-      <p class="materia-cabecalho__linha reveal">
-        Álgebra, geometria, estatística e preparação para o Enem — o que venho estudando, trimestre
-        a trimestre.
-      </p>
-      <!-- ===== FIM EDITE AQUI ===== -->
+    <!-- cena de abertura: imagem + textos em código (mesmo estilo da Início) -->
+    <header class="cena-materia cena-materia--clara">
+      <img src="../assets/img/rua/xadrez.jpg" class="cena-materia__fundo" alt="">
+      <div class="cena-materia__texto">
+        <span class="cena-materia__sobre">Área de estudo · 04</span>
+        <h1 class="cena-materia__titulo">Matemática</h1>
+        <span class="cena-materia__script">álgebra · geometria · estatística</span>
+        <!-- ===== EDITE AQUI: linha de contexto ===== -->
+        <p class="cena-materia__linha">Álgebra, geometria, estatística e preparação para o Enem — o que venho estudando, trimestre a trimestre.</p>
+        <!-- ===== FIM EDITE AQUI ===== -->
+      </div>
     </header>
+
+    <div class="divisoria" aria-hidden="true">
+      <span class="divisoria__linha"></span>
+      <img src="../assets/img/logo.png" alt="" class="divisoria__logo">
+      <span class="divisoria__linha"></span>
+    </div>
 
     <section class="secao">
       <div class="container">
@@ -255,64 +258,12 @@
 
         <!-- ===================== 3º TRIMESTRE ===================== -->
         <div class="painel" id="mat-t3" data-painel>
-
-          <div class="resumo-grid" data-stagger>
-            <div class="resumo-card vidro reveal">
-              <h3 class="resumo-card__titulo">O que estudei</h3>
-              <p class="resumo-card__texto">Revisão geral de matemática básica focada nos temas mais cobrados no Enem.
-              </p>
-            </div>
-            <div class="resumo-card vidro reveal">
-              <h3 class="resumo-card__titulo">Trabalhos/Projeto</h3>
-              <p class="resumo-card__texto">Prova simulada estilo Enem, com resolução comentada.</p>
-            </div>
-            <div class="resumo-card vidro reveal">
-              <h3 class="resumo-card__titulo">O que ficou comigo</h3>
-              <p class="resumo-card__texto">Identifiquei meus pontos fracos para focar os estudos até o vestibular.</p>
-            </div>
-          </div>
-
-          <h2 class="tarefas-titulo" data-split>Tarefas entregues</h2>
-          <div class="tarefas-lista">
-            <!-- ===== EDITE AQUI: copie este bloco para cada nova tarefa ===== -->
-            <article class="tarefa vidro">
-              <button class="tarefa__cabecalho" type="button" aria-expanded="false">
-                <span class="tarefa__codigo">T03</span>
-                <span class="tarefa__titulo">Prova simulada Enem — Matemática</span>
-                <span class="tarefa__data mono">21/10/2026</span>
-                <span class="tarefa__seta" aria-hidden="true"></span>
-              </button>
-              <div class="tarefa__corpo-wrapper">
-                <div class="tarefa__corpo-interno">
-                  <div class="tarefa__corpo">
-                    <div class="tags">
-                      <span class="tag">Individual</span>
-                      <span class="tag">Nota: 8,2</span>
-                      <span class="tag">Prof. Marcelo</span>
-                    </div>
-                    <div class="tarefa__descricao">
-                      <p><strong>O que o professor pediu:</strong> Realizar uma prova simulada com questões no estilo
-                        Enem e revisar a resolução comentada em sala.</p>
-                      <p><strong>Como eu fiz:</strong> Fiz o simulado dentro do tempo cronometrado e depois revisei cada
-                        questão errada, refazendo a resolução comentada.</p>
-                      <p><strong>O que aprendi:</strong> A gerenciar melhor o tempo durante uma prova longa e a
-                        identificar os temas que preciso reforçar.</p>
-                    </div>
-                    <div class="anexos">
-                      <span class="anexos__rotulo mono">Anexos</span>
-                      <div class="anexos__lista">
-                        <a href="../assets/arquivos/matematica/simulado-enem-resolucao.pdf" download class="anexo">
-                          <span class="anexo__tipo">PDF</span>
-                          <span class="anexo__nome">simulado-enem-resolucao.pdf</span>
-                          <span class="anexo__seta" aria-hidden="true">↓</span>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </article>
-          </div>
+          <!-- As atividades do 3º trimestre são montadas por assets/js/trimestre3.js
+               (edite os dados lá, na chave "matematica"). -->
+          <div data-t3="matematica"></div>
+          <noscript>
+            <p class="resumo-card__texto">Ative o JavaScript para ver as atividades do 3º trimestre.</p>
+          </noscript>
         </div>
 
       </div>
@@ -321,6 +272,7 @@
   </main>
 
   <footer class="rodape">
+    <div class="rodape__marca" aria-hidden="true">VICTOR<span>Morsoletto</span></div>
     <div class="container rodape__inner">
       <p class="rodape__direitos">© 2026 Victor Morsoletto de Oliveira. Todos os direitos reservados.</p>
       <nav class="rodape__links" aria-label="Links do rodapé">
@@ -331,9 +283,11 @@
     </div>
   </footer>
 
+  <script src="../assets/js/trimestre3.js" defer></script>
   <script src="../assets/js/estrelas.js" defer></script>
   <script src="../assets/js/main.js" defer></script>
   <script src="../assets/js/animacoes.js" defer></script>
+  <script src="../assets/js/extras.js" defer></script>
 </body>
 
 </html>

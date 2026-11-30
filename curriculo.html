@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body data-page="curriculo">
+<body class="tema-rua" data-page="curriculo">
 
 <canvas id="estrelas" aria-hidden="true"></canvas>
 <div class="barra-progresso" aria-hidden="true"></div>
@@ -19,10 +19,9 @@
 <header class="navbar">
   <div class="navbar__inner">
     <a href="index.html" class="marca">
-      <span class="marca__quadro" aria-hidden="true">VM</span>
+      <img src="assets/img/logo.png" alt="" class="marca__logo" aria-hidden="true">
       <span class="marca__textos">
-        <span class="marca__nome">Victor Morsoletto</span>
-        <span class="marca__sub">Portfólio do estudante</span>
+        <span class="marca__nome">Victor <span class="marca__nome-destaque">Morsoletto</span></span>
       </span>
     </a>
 
@@ -58,20 +57,25 @@
 
 <main>
 
-  <header class="materia-cabecalho container">
-    <span class="sobrancelha reveal">
-      <span class="sobrancelha__ponto" aria-hidden="true"></span>
-      TRAJETÓRIA E HABILIDADES
-    </span>
-    <h1 class="materia-cabecalho__titulo" data-split>Currículo</h1>
-    <span class="materia-cabecalho__fio" aria-hidden="true"></span>
-    <!-- ===== EDITE AQUI: linha de contexto do currículo ===== -->
-    <p class="materia-cabecalho__linha reveal">
-      Um resumo da minha trajetória no Ensino Médio Técnico, das habilidades em programação que
-      venho desenvolvendo e dos projetos que já construí — dentro e fora da escola.
-    </p>
-    <!-- ===== FIM EDITE AQUI ===== -->
-  </header>
+    <!-- cena de abertura: imagem + textos em código (mesmo estilo da Início) -->
+    <header class="cena-materia cena-materia--cartaz">
+      <img src="assets/img/rua/shine.jpg" class="cena-materia__fundo" alt="">
+      <figure class="cena-materia__cartaz"><img src="assets/img/rua/shine.jpg" alt="" loading="eager"></figure>
+      <div class="cena-materia__texto">
+        <span class="cena-materia__sobre">Trajetória · 2026</span>
+        <h1 class="cena-materia__titulo">Currículo</h1>
+        <span class="cena-materia__script">estudo, código e quadra</span>
+        <!-- ===== EDITE AQUI: linha de contexto ===== -->
+        <p class="cena-materia__linha">Um resumo da minha trajetória no Ensino Médio Técnico, das habilidades em programação que venho desenvolvendo e dos projetos que já construí — dentro e fora da escola.</p>
+        <!-- ===== FIM EDITE AQUI ===== -->
+      </div>
+    </header>
+
+    <div class="divisoria" aria-hidden="true">
+      <span class="divisoria__linha"></span>
+      <img src="assets/img/logo.png" alt="" class="divisoria__logo">
+      <span class="divisoria__linha"></span>
+    </div>
 
   <section class="secao">
     <div class="container">
@@ -279,6 +283,7 @@
 </main>
 
 <footer class="rodape">
+    <div class="rodape__marca" aria-hidden="true">VICTOR<span>Morsoletto</span></div>
   <div class="container rodape__inner">
     <p class="rodape__direitos">© 2026 Victor Morsoletto de Oliveira. Todos os direitos reservados.</p>
     <nav class="rodape__links" aria-label="Links do rodapé">
@@ -292,5 +297,6 @@
 <script src="assets/js/estrelas.js" defer></script>
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/animacoes.js" defer></script>
+  <script src="assets/js/extras.js" defer></script>
 </body>
 </html>
