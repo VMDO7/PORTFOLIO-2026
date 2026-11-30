@@ -338,6 +338,19 @@
 
   /* ---------------- laço principal ---------------- */
   let ultimo = 0, acumulado = 0;
+  // só desenha quando a quadra está na tela (ou numa partida em andamento)
+  let naTela = false, laco = false;
+  function ligarLaco() {
+    if (laco) return;
+    laco = true;
+    ultimo = 0;
+    requestAnimationFrame(quadro);
+  }
+  new IntersectionObserver((entradas) => {
+    naTela = entradas[0].isIntersecting;
+    if (naTela) ligarLaco();
+  }).observe(canvas);
+
   function quadro(agora) {
     const dt = Math.min(0.05, (agora - (ultimo || agora)) / 1000);
     ultimo = agora;
@@ -368,7 +381,8 @@
     desenharDica();
     desenharTextos();
 
-    requestAnimationFrame(quadro);
+    if (naTela || estado.rodando) requestAnimationFrame(quadro);
+    else laco = false;
   }
 
   function atualizarPlacar() {
@@ -405,6 +419,5 @@
     raiz.classList.remove("jogo--em-chamas");
   }
 
-  botao.addEventListener("click", iniciar);
-  requestAnimationFrame(quadro);
+  botao.addEventListener("click", () => { iniciar(); ligarLaco(); });
 })();

@@ -52,8 +52,12 @@
     anel.setAttribute("aria-hidden", "true");
     document.body.appendChild(anel);
 
-    let x = -100, y = -100, ax = -100, ay = -100;
-    window.addEventListener("pointermove", (e) => { x = e.clientX; y = e.clientY; anel.classList.add("cursor--visivel"); });
+    let x = -100, y = -100, ax = -100, ay = -100, seguindo = false;
+    window.addEventListener("pointermove", (e) => {
+      x = e.clientX; y = e.clientY;
+      anel.classList.add("cursor--visivel");
+      if (!seguindo) { seguindo = true; requestAnimationFrame(seguir); }
+    }, { passive: true });
     document.addEventListener("pointerleave", () => anel.classList.remove("cursor--visivel"));
 
     document.addEventListener("pointerover", (e) => {
@@ -63,12 +67,14 @@
     document.addEventListener("pointerdown", () => anel.classList.add("cursor--clique"));
     document.addEventListener("pointerup", () => anel.classList.remove("cursor--clique"));
 
-    (function seguir() {
+    // segue o mouse e para sozinho quando alcança (não fica rodando à toa)
+    function seguir() {
       ax += (x - ax) * 0.2;
       ay += (y - ay) * 0.2;
-      anel.style.transform = `translate(${ax}px, ${ay}px)`;
-      requestAnimationFrame(seguir);
-    })();
+      anel.style.transform = `translate3d(${ax}px, ${ay}px, 0)`;
+      if (Math.abs(x - ax) + Math.abs(y - ay) > 0.3) requestAnimationFrame(seguir);
+      else seguindo = false;
+    }
   }
 
   /* ---------------- 3. voltar ao topo ---------------- */

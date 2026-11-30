@@ -357,13 +357,20 @@
     callbacksDoLoopDePonteiro.push(callback);
   }
 
+  // o loop roda enquanto o mouse se mexe e para ~1,5 s depois que ele para
+  // (antes rodava para sempre, gastando processamento à toa)
   function iniciarLoopPonteiro() {
     if (!callbacksDoLoopDePonteiro.length) return;
-    function quadro() {
+    let ultimoMovimento = 0, rodando = false;
+    function quadro(agora) {
       callbacksDoLoopDePonteiro.forEach((callback) => callback());
-      requestAnimationFrame(quadro);
+      if (agora - ultimoMovimento < 1500) requestAnimationFrame(quadro);
+      else rodando = false;
     }
-    requestAnimationFrame(quadro);
+    window.addEventListener("mousemove", () => {
+      ultimoMovimento = performance.now();
+      if (!rodando) { rodando = true; requestAnimationFrame(quadro); }
+    }, { passive: true });
   }
 
   function iniciarBotoesMagneticos() {

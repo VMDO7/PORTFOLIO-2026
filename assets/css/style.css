@@ -166,8 +166,6 @@ body::before {
     radial-gradient(42vmax 34vmax at 85% 40%, rgba(var(--nebula-b-rgb), 0.16), transparent 70%),
     radial-gradient(36vmax 30vmax at 50% 95%, rgba(var(--nebula-a-rgb), 0.14), transparent 70%),
     radial-gradient(30vmax 26vmax at 50% 12%, rgba(var(--materia-rgb), 0.10), transparent 72%);
-  filter: blur(80px);
-  animation: nebulosa-respira 48s ease-in-out infinite alternate;
 }
 
 @keyframes nebulosa-respira {
@@ -1758,14 +1756,12 @@ html.intro-ativa, html.intro-ativa body { overflow: hidden; }
 .reveal {
   opacity: 0;
   transform: translateY(32px);
-  filter: blur(6px);
-  transition: opacity 0.9s ease, transform 0.9s ease, filter 0.9s ease;
+  transition: opacity 0.9s ease, transform 0.9s ease;
 }
 
 .reveal.is-in {
   opacity: 1;
   transform: translateY(0);
-  filter: blur(0);
 }
 
 /* [data-split]: cada palavra vira um par de spans (fora com overflow
@@ -1920,7 +1916,7 @@ textarea:focus-visible,
 
 /* ---------------------------------------------------------------------
    CAPA EM CÓDIGO (página inicial)
-   Fundo = assets/img/capa-fundo.png (1920×1080). Os textos grandes são
+   Fundo = assets/img/capa-fundo.webp (1920×1080). Os textos grandes são
    posicionados em % da capa e medidos em cqw (1cqw = 1% da largura),
    então acompanham a imagem em qualquer tamanho de tela.
    --------------------------------------------------------------------- */
@@ -2545,8 +2541,9 @@ textarea:focus-visible,
 
 /* pôster colado: a imagem aparece inteira à direita, com fita; o fundo é ela mesma desfocada */
 .cena-materia--cartaz .cena-materia__fundo {
-  filter: blur(40px) brightness(0.35) saturate(1.2);
-  scale: 1.25;
+  object-fit: cover;
+  filter: brightness(0.35) saturate(1.2);
+  scale: 1.1;
 }
 .cena-materia--cartaz::after {
   background:
@@ -2768,7 +2765,7 @@ html::after {
   pointer-events: none;
   opacity: 0.07;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  animation: granulado 0.9s steps(4) infinite;
+  will-change: transform;
 }
 /* mexe a textura por dentro (background-position), sem sair da tela */
 @keyframes granulado {

@@ -20,7 +20,7 @@
 
   <!-- ================= INTRO (só na primeira visita; clique para pular) ================= -->
   <div class="intro" id="intro" role="button" tabindex="0" aria-label="Vídeo de introdução. Clique para pular.">
-    <video class="intro__video" src="assets/video/intro.mp4" playsinline preload="auto"></video>
+    <video class="intro__video" data-src="assets/video/intro.mp4" playsinline preload="none"></video>
     <span class="intro__dica mono" aria-hidden="true">Clique para pular</span>
   </div>
   <script>
@@ -39,6 +39,8 @@
         return;
       }
 
+      // o vídeo só começa a baixar quando a intro vai mesmo aparecer
+      video.src = video.dataset.src;
       document.documentElement.classList.add("intro-ativa");
       var encerrado = false;
 
@@ -67,14 +69,12 @@
       intro.focus();
     })();
   </script>
-
-  <canvas id="estrelas" aria-hidden="true"></canvas>
   <div class="barra-progresso" aria-hidden="true"></div>
 
   <header class="navbar">
     <div class="navbar__inner">
       <a href="index.html" class="marca">
-        <img src="assets/img/logo.png" alt="" class="marca__logo" aria-hidden="true">
+        <img decoding="async" src="assets/img/logo.png" alt="" class="marca__logo" aria-hidden="true">
         <span class="marca__textos">
           <span class="marca__nome">Victor <span class="marca__nome-destaque">Morsoletto</span></span>
         </span>
@@ -120,8 +120,8 @@
     <!-- ================= HERO ================= -->
     <section class="capa-palco">
       <div class="capa">
-        <!-- fundo: colagens + textos pequenos (assets/img/capa-fundo.png); textos grandes em código -->
-        <img src="assets/img/capa-fundo.png" width="1920" height="1080" class="capa__fundo" alt="">
+        <!-- fundo: colagens + textos pequenos (assets/img/capa-fundo.webp); textos grandes em código -->
+        <img decoding="async" src="assets/img/capa-fundo.webp" width="1920" height="1080" class="capa__fundo" alt="">
         <h1 class="capa__titulo">
           <span class="capa__palavra capa__portfolio">PORTFOLIO</span>
           <span class="capa__palavra capa__systems">SYSTEMS</span>
@@ -135,14 +135,14 @@
     <!-- divisória entre a capa e o Sobre mim -->
     <div class="divisoria" aria-hidden="true">
       <span class="divisoria__linha"></span>
-      <img src="assets/img/logo.png" alt="" class="divisoria__logo">
+      <img decoding="async" src="assets/img/logo.png" alt="" class="divisoria__logo">
       <span class="divisoria__linha"></span>
     </div>
 
     <!-- ================= SOBRE MIM ================= -->
     <section class="sobre-capa" id="sobre">
-      <!-- fundo: "SOBRE MIM", "Moesoletto" e o pôster (assets/img/sobre-fundo.png); o texto é código -->
-      <img src="assets/img/sobre-fundo.png" width="1920" height="1080" class="sobre-capa__fundo" loading="lazy" alt="">
+      <!-- fundo: "SOBRE MIM", "Moesoletto" e o pôster (assets/img/sobre-fundo.webp); o texto é código -->
+      <img decoding="async" src="assets/img/sobre-fundo.webp" width="1920" height="1080" class="sobre-capa__fundo" loading="lazy" alt="">
       <h2 class="visualmente-oculto">Sobre mim</h2>
       <!-- ===== EDITE AQUI: texto do Sobre mim ===== -->
       <p class="sobre-capa__texto">
@@ -160,9 +160,9 @@
 
     <!-- ================= MATÉRIAS ================= -->
     <section class="materias-capa" id="materias">
-      <!-- arte: cavalos + data e assinatura (assets/img/materias-cavalos.png); o título é código -->
+      <!-- arte: cavalos + data e assinatura (assets/img/materias-cavalos.webp); o título é código -->
       <div class="materias-capa__arte">
-        <img src="assets/img/materias-cavalos.png" width="1920" height="1080" class="materias-capa__fundo" loading="lazy" alt="">
+        <img decoding="async" src="assets/img/materias-cavalos.webp" width="1920" height="1080" class="materias-capa__fundo" loading="lazy" alt="">
         <div class="materias-capa__cabecalho">
           <span class="materias-capa__sobre">Áreas de estudo · 2026</span>
           <h2 class="materias-capa__titulo">MATÉRIAS</h2>
@@ -220,13 +220,13 @@
         <span class="mural__script">o que me inspira</span>
       </div>
       <div class="mural__parede">
-        <figure class="mural__peca mural__peca--kd"><img src="assets/img/rua/kd.jpg" alt="Colagem em preto e branco de um jogador de basquete" loading="lazy"></figure>
-        <figure class="mural__peca mural__peca--art"><img src="assets/img/rua/art-is-different.jpg" alt="Tipografia vermelha: Art is different" loading="lazy"></figure>
-        <figure class="mural__peca mural__peca--cartazes"><img src="assets/img/rua/cartazes-rasgados.jpg" alt="Cartazes rasgados colados em uma parede" loading="lazy"></figure>
+        <figure class="mural__peca mural__peca--kd"><img decoding="async" src="assets/img/rua/kd.jpg" alt="Colagem em preto e branco de um jogador de basquete" loading="lazy"></figure>
+        <figure class="mural__peca mural__peca--art"><img decoding="async" src="assets/img/rua/art-is-different.jpg" alt="Tipografia vermelha: Art is different" loading="lazy"></figure>
+        <figure class="mural__peca mural__peca--cartazes"><img decoding="async" src="assets/img/rua/cartazes-rasgados.jpg" alt="Cartazes rasgados colados em uma parede" loading="lazy"></figure>
         <blockquote class="mural__frase">Tudo posso naquele que me fortalece</blockquote>
-        <figure class="mural__peca mural__peca--eu"><img src="assets/img/Foto-minha.jpeg" alt="Foto de Victor Morsoletto de Oliveira" loading="lazy"><figcaption>eu, 2026</figcaption></figure>
-        <figure class="mural__peca mural__peca--lata"><img src="assets/img/rua/lata.jpg" alt="Lata amassada em preto e branco" loading="lazy"></figure>
-        <figure class="mural__peca mural__peca--shine"><img src="assets/img/rua/shine.jpg" alt="Colagem de basquete com a palavra Shine" loading="lazy"></figure>
+        <figure class="mural__peca mural__peca--eu"><img decoding="async" src="assets/img/Foto-minha.jpeg" alt="Foto de Victor Morsoletto de Oliveira" loading="lazy"><figcaption>eu, 2026</figcaption></figure>
+        <figure class="mural__peca mural__peca--lata"><img decoding="async" src="assets/img/rua/lata.jpg" alt="Lata amassada em preto e branco" loading="lazy"></figure>
+        <figure class="mural__peca mural__peca--shine"><img decoding="async" src="assets/img/rua/shine.jpg" alt="Colagem de basquete com a palavra Shine" loading="lazy"></figure>
       </div>
     </section>
 
@@ -288,8 +288,6 @@
       </nav>
     </div>
   </footer>
-
-  <script src="assets/js/estrelas.js" defer></script>
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/animacoes.js" defer></script>
   <script src="assets/js/jogo.js" defer></script>
